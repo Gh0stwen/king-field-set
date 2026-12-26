@@ -1,0 +1,402 @@
+[
+ {
+  "name": "Imperial Guard",
+  "cost": "2W",
+  "type": "Summon Soldier",
+  "rarity": "common",
+  "text": "Attacking does not cause Imperial Guard to tap.",
+  "pt": "3/2"
+ },
+ {
+  "name": "Houser Forester",
+  "cost": "1WW",
+  "type": "Summon Soldier Legend",
+  "rarity": "rare",
+  "text": "First strike\nAll other Soldiers you control get +1/+1.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Orladin",
+  "cost": "4WW",
+  "type": "Ancient Sorcery",
+  "rarity": "rare",
+  "text": "Orladin deals 7 damage divided any way you choose among any number of target creatures. Gain 7 life.",
+  "pt": ""
+ },
+ {
+  "name": "Seath",
+  "cost": "4WW",
+  "type": "Summon Ancient Dragon Legend",
+  "rarity": "mythic rare",
+  "text": "Flying\nWhen Seath comes into play, gain control of target creature as long as you control Seath.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Refma",
+  "cost": "1U",
+  "type": "Summon Elf Spirit",
+  "rarity": "common",
+  "text": "Flying\nWhenever Refma damages a player, tap target land that player controls. That land does not untap during its controller's next untap phase.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Leon Shore",
+  "cost": "2U",
+  "type": "Summon Elf Legend",
+  "rarity": "rare",
+  "text": "{3}{U}, {T}, Sacrifice an artifact: Search your library for an Ancient artifact card and put it into play. Reshuffle your library afterwards.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Refusal",
+  "cost": "1UU",
+  "type": "Ancient Interrupt",
+  "rarity": "rare",
+  "text": "Counter target spell. Prevent all damage dealt to you this turn.",
+  "pt": ""
+ },
+ {
+  "name": "Alexander",
+  "cost": "2UU",
+  "type": "Summon Champion Legend",
+  "rarity": "mythic rare",
+  "text": "When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target non-land permanent.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Restless Bones of Melanat",
+  "cost": "1B",
+  "type": "Summon Skeleton",
+  "rarity": "common",
+  "text": "Restless Bones of Melanat attacks each turn if able.\n{B}: Regenerate",
+  "pt": "2/2"
+ },
+ {
+  "name": "Skull Master",
+  "cost": "2BB",
+  "type": "Summon Skeleton",
+  "rarity": "rare",
+  "text": "All other Skeletons you control get +1/+1.\n{1}{B}, {T}: Put a Skeleton token into play. Treat this token as a 1/1 black creature.\nIf Skull Master is damaged by a red source, bury Skull Master.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Old Hand",
+  "cost": "2B",
+  "type": "Summon Skeleton Pirate Legend",
+  "rarity": "uncommon",
+  "text": "When Old Hand is put into the graveyard from play, you may search your library for an artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Guyra",
+  "cost": "5BB",
+  "type": "Summon Ancient Dragon Legend",
+  "rarity": "mythic rare",
+  "text": "Flying\nDuring your upkeep, target opponent buries a creature he or she controls.\nIf Moonlight Sword is in play, you may pay {3}{B}{B} during your upkeep to return Guyra from your graveyard to play.",
+  "pt": "6/6"
+ },
+ {
+  "name": "Salamander",
+  "cost": "1R",
+  "type": "Summon Elemental",
+  "rarity": "uncommon",
+  "text": "Salamander cannot attack.\n{R}, {T}: Salamander deals 1 damage to target creature or player.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Fire Storm",
+  "cost": "3R",
+  "type": "Pyromancy Sorcery",
+  "rarity": "uncommon",
+  "text": "Fire Storm deals 3 damage to target creature and 1 damage to each other creature its controller controls.",
+  "pt": ""
+ },
+ {
+  "name": "Thedek",
+  "cost": "4RR",
+  "type": "Ancient Pyromancy Sorcery",
+  "rarity": "rare",
+  "text": "Put two Black Flame Dragon tokens into play. Treat these tokens as 4/4 red creatures with flying that can attack the turn they come into play. Exile them at end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Jean Alfred Forester",
+  "cost": "1RR",
+  "type": "Summon Champion Legend",
+  "rarity": "mythic rare",
+  "text": "First strike\nJean can attack the turn he comes into play.",
+  "pt": "4/3"
+ },
+ {
+  "name": "Mantrap",
+  "cost": "1G",
+  "type": "Summon Plant",
+  "rarity": "common",
+  "text": "Mantrap cannot attack.\nCreatures blocked by Mantrap do not untap during their controller's next untap phase.",
+  "pt": "1/5"
+ },
+ {
+  "name": "Head Eater",
+  "cost": "3G",
+  "type": "Summon Plant",
+  "rarity": "uncommon",
+  "text": "When Head Eater comes into play, exile target creature an opponent controls with power no greater than 3. When Head Eater leaves play, return that creature to play under its owner's control.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Queen Termite",
+  "cost": "3GG",
+  "type": "Summon Insect",
+  "rarity": "rare",
+  "text": "Queen Termite cannot attack.\nDuring your upkeep, put a Termite token into play. Treat this token as a 1/1 green Insect creature.",
+  "pt": "3/6"
+ },
+ {
+  "name": "Vallad",
+  "cost": "4GG",
+  "type": "Summon Ancient Dragon Legend",
+  "rarity": "mythic rare",
+  "text": "Draw one extra card during your draw phase.\nWhen Vallad is put into the graveyard from play, search your library for Seath or Guyra and put it into play. Reshuffle your library afterwards.",
+  "pt": "0/8"
+ },
+ {
+  "name": "Lyle Forester",
+  "cost": "1WUR",
+  "type": "Summon Champion Legend",
+  "rarity": "mythic rare",
+  "text": "First strike\nYour Ancient spells cost {1} less to play.\nLyle gets +1/+1 for each Ancient card you control.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Moonlight Sword",
+  "cost": "3",
+  "type": "Ancient Artifact",
+  "rarity": "mythic rare",
+  "text": "{1}, {T}: Target creature gets +3/+3 and gains first strike until end of turn.\n{1}, {T}: Bury target white Dragon.",
+  "pt": ""
+ },
+ {
+  "name": "Dark Slayer",
+  "cost": "3",
+  "type": "Ancient Artifact",
+  "rarity": "mythic rare",
+  "text": "{1}, {T}: Target creature gets +2/+2 and gains protection from the color of your choice other than white until end of turn.\n{1}, {T}: Bury target black Dragon.",
+  "pt": ""
+ },
+ {
+  "name": "Skull Trap",
+  "cost": "2",
+  "type": "Artifact Creature",
+  "rarity": "common",
+  "text": "Counts as a Skeleton\nCreatures blocked by Skull Trap do not untap during their controller's next untap phase.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Seath's Fountain",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{2}, {T}: Gain 2 life.",
+  "pt": ""
+ },
+ {
+  "name": "David Silviera",
+  "cost": "3W",
+  "type": "Summon Soldier Legend",
+  "rarity": "uncommon",
+  "text": "When David Silviera comes into play, put two Villager tokens into play. Treat these tokens as 1/1 white creatures that count as Soldiers.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Juedds Kross",
+  "cost": "1W",
+  "type": "Summon Cleric Legend",
+  "rarity": "uncommon",
+  "text": "{W}, {T}: Exile target card in any graveyard. Gain 1 life.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Light Needle",
+  "cost": "W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Light Needle deals 2 damage to target attacking or blocking creature. If that creature is black, Light Needle deals 4 damage instead.",
+  "pt": ""
+ },
+ {
+  "name": "Breath",
+  "cost": "1W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Untap target creature. Gain 3 life.\nDraw a card at the beginning of the next turn's upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "Merrill Ur",
+  "cost": "3UU",
+  "type": "Summon Elf Legend",
+  "rarity": "mythic rare",
+  "text": "All other Elves you control get +1/+1.\n{2}{B}{B}: Return Merrill Ur to play. Use this ability only if he is in your graveyard. If he leaves play afterwards, exile him.",
+  "pt": "3/4"
+ },
+ {
+  "name": "Kraken",
+  "cost": "4UU",
+  "type": "Summon Kraken",
+  "rarity": "rare",
+  "text": "Kraken cannot attack if defending player controls no islands.\n{2}{U}: Tap target creature without flying.",
+  "pt": "6/6"
+ },
+ {
+  "name": "Tarn",
+  "cost": "3U",
+  "type": "Summon Ice Golem",
+  "rarity": "common",
+  "text": "Any creature damaged by Tarn does not untap during its controller's next untap phase.",
+  "pt": "2/4"
+ },
+ {
+  "name": "Walwind",
+  "cost": "4UU",
+  "type": "Ancient Sorcery",
+  "rarity": "rare",
+  "text": "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying.",
+  "pt": ""
+ },
+ {
+  "name": "Reinhardt III",
+  "cost": "2BB",
+  "type": "Summon King Legend",
+  "rarity": "mythic rare",
+  "text": "Trample\nDuring your upkeep, sacrifice another creature or Reinhardt III deals 3 damage to you.\n{2}{B}: Regenerate",
+  "pt": "5/5"
+ },
+ {
+  "name": "Galth Fee",
+  "cost": "3B",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "Whenever Galth Fee is blocked by any creature, he deals 2 damage to that creature.\nDuring your upkeep, Galth Fee deals 1 damage to you.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Scythe Skeleton",
+  "cost": "3B",
+  "type": "Summon Skeleton",
+  "rarity": "uncommon",
+  "text": "{B}, {T}: Target creature gets -2/-0 until end of turn.",
+  "pt": "3/2"
+ },
+ {
+  "name": "Death Fighter",
+  "cost": "3B",
+  "type": "Summon Soldier",
+  "rarity": "common",
+  "text": "When Death Fighter comes into play, you may return target Soldier or Skeleton card from your graveyard to your hand.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Evil Dark Magician",
+  "cost": "3B",
+  "type": "Summon Wizard",
+  "rarity": "rare",
+  "text": "{3}{B}, {T}: Take target creature from any graveyard and put it into play under your control. If you lose control of Evil Dark Magician or he leaves play, bury that creature.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Garnabus",
+  "cost": "2RR",
+  "type": "Summon Wizard Legend",
+  "rarity": "rare",
+  "text": "All Elementals you control get +1/+1.\n{1}{R}, {T}: Garnabus deals 2 damage to target creature.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Fire Wall",
+  "cost": "2R",
+  "type": "Pyromancy Instant",
+  "rarity": "uncommon",
+  "text": "Fire Wall deals 2 damage to each attacking creature.",
+  "pt": ""
+ },
+ {
+  "name": "Dragonewt",
+  "cost": "2R",
+  "type": "Summon Dragon Soldier",
+  "rarity": "common",
+  "text": "{R}: +1/+0 until end of turn",
+  "pt": "2/2"
+ },
+ {
+  "name": "Miria",
+  "cost": "2G",
+  "type": "Summon Faerie Legend",
+  "rarity": "mythic rare",
+  "text": "Flying\n{2}{G}, {T}: Search your library for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Shudom",
+  "cost": "4GG",
+  "type": "Ancient Sorcery",
+  "rarity": "rare",
+  "text": "Shudom deals 3 damage to each creature without flying. Then put a Two-Headed Dragon token into play. Treat this token as a 5/5 green creature.",
+  "pt": ""
+ },
+ {
+  "name": "Log Stalker",
+  "cost": "3G",
+  "type": "Summon Plant",
+  "rarity": "common",
+  "text": "As long as Log Stalker is untapped, it cannot be the target of spells or effects controlled by any opponent.",
+  "pt": "3/4"
+ },
+ {
+  "name": "Varde",
+  "cost": "1GG",
+  "type": "Summon Elf Legend",
+  "rarity": "rare",
+  "text": "All Plants you control get +1/+1 and can attack even if they normally cannot.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Necron",
+  "cost": "2BR",
+  "type": "Summon Champion Legend",
+  "rarity": "mythic rare",
+  "text": "{1}{R}, {T}: Necron deals an amount of damage equal to his power to target creature. That creature deals an amount of damage equal to its power to Necron.",
+  "pt": "4/4"
+ },
+ {
+  "name": "King Alfred",
+  "cost": "3WB",
+  "type": "Summon King Legend",
+  "rarity": "rare",
+  "text": "First strike\nWhen King Alfred is put into the graveyard from play, search your library for Moonlight Sword and put it into your hand. Reshuffle your library afterwards.",
+  "pt": "5/4"
+ },
+ {
+  "name": "Excellector",
+  "cost": "2",
+  "type": "Ancient Artifact",
+  "rarity": "mythic rare",
+  "text": "{1}, {T}: Target creature gets +1/+1 until end of turn for each Ancient card you control.",
+  "pt": ""
+ },
+ {
+  "name": "Truth Mirror",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{1}, {T}: Look at target player's hand.\n{2}, Sacrifice Truth Mirror: Draw a card.",
+  "pt": ""
+ },
+ {
+  "name": "Royal Cemetery",
+  "cost": "",
+  "type": "Land",
+  "rarity": "rare",
+  "text": "Comes into play tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Return target Skeleton card from your graveyard to your hand.",
+  "pt": ""
+ }
+]

@@ -1,0 +1,7 @@
+exec(open('/home/claude/kfs/comp4.py').read().split("if __name__=='__main__':")[0])
+finish(grade(crop(F('g1_movie000/0229'),.35,.2,.55),1.05,1.15),'Villager')
+finish(fig(grade(bl(crop(F('g1_movie010/0084'),.3,.5,1),3),.65,1.1,.7),'Kf3-skeleton-render',.5,1.02,.97,(230,230,210),b=1.05),'Skeleton')
+finish(fig(grade(bl(crop(F('g1_movie000/0277'),.6,.5,1),3),1.6),'Kf2-termite-render',.5,.92,.7,(255,230,185),b=1.5),'Termite')
+b=Image.open('art/Walwind.png').convert('RGB'); print([k for k in IC if 'wolf' in k or 'beast' in k]); b=grade(b,.62,1.1); g=beast(b,'wolf-head',820,140,40,(150,165,215),(240,245,255),rimw=14); finish(Image.blend(b,g,.8),'Ghost Beast')
+b=grade(bl(crop(fr('g2_movie203/0081',88,150),.55,.5,1),6),1.2,1.15,1.2); b=ImageChops.screen(b,fire_l(fl2,760,1.3)); b=beast(b,'wyvern',800,150,60,(6,3,5),(255,120,40),rimw=12); finish(ImageChops.screen(b,fire_l(fl,400,1.4)),'Black Flame Dragon')
+b=grade(bl(tint(stone,(120,125,60),.25),2),1.2,1.15); b=beast(b,'double-dragon',860,120,60,(62,66,34),(235,235,160),tex=stone,texa=.55,rimw=20,flip=True); finish(b,'Two-Headed Dragon')
