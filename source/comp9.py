@@ -1,7 +1,7 @@
 exec(open('/home/claude/kfs/comp8.py').read().split("@art('Homing Flash')")[0]); A={}
 hallfire=lambda:SC(tint(grade(bl(crop(WK('Kf3-crooked-demon-attack').convert('RGB'),.99,.45,.36),3),1.0),(70,20,5),.3),radial(550,900,700,(110,40,8),1.5))
 RR('Virulent',red,'Kf3-virulent-render',.5,.95,.9,(255,205,165),b=1.2,shadow=False,glow=(140,45,10))
-@art('Thedeks Flame Spirit')
+@art('Thedeks Fire Spirit')
 def _(): b=grade(crop(WK('Fire_Spirit').convert('RGB'),.5,.47,.85),1.45,1.15); b=tint(b,(130,60,15),.12); r=rg(5); z=NEW(); d=ImageDraw.Draw(z); [d.ellipse((x-k,y-k,x+k,y+k),fill=(255,int(120+90*q),40)) for x,y,k,q in ((560+r.normal(0,46)*(1+t*3),640+t*330,46*(1-t*.45)*r.uniform(.4,1),r.uniform(0,1)) for t in np.linspace(0,1,26))]; return SC(SC(b,z.filter(ImageFilter.GaussianBlur(34))),z.filter(ImageFilter.GaussianBlur(9)))
 RR('Gable',hallfire,'Kf3-graine-render',.5,.96,.9,(255,215,175),b=1.05,shadow=False,glow=(110,40,10))
 @art('Cable')

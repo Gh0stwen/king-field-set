@@ -91,7 +91,7 @@ def rays(col=(255,190,70)):
     z=NEW(); d=ImageDraw.Draw(z); r=np.random.default_rng(6)
     for q in range(150): a=r.uniform(0,6.283); L=r.uniform(180,400); u,v=560+np.cos(a)*L,440+np.sin(a)*L; k=r.uniform(1,5); d.ellipse((u-k,v-k,u+k,v+k),fill=col)
     return z
-@art('Fire Ball')
+@art('Ball of Fire')
 def _():
     b=grade(bl(crop(F('g2_movie202/0022'),.5,.5,1),3),.9); s=np.asarray(fl2.resize((900,420)).convert('L')); yy,xx=np.mgrid[0:H,0:W].astype('float32'); dx,dy=xx-560,yy-440; rr=np.hypot(dx,dy); th=np.arctan2(dy,dx)
     f=cv2.remap(s,((np.abs(th)/3.1416)*860+20).astype('float32'),(400-rr*1.02+30*np.sin(th*7)).astype('float32'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT).astype(float); f=f/np.percentile(f,97); w=np.clip(1.25-rr/330,0,1); v=(255*(f*.75+.45)*w).clip(0,255).astype('uint8')

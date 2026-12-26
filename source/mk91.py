@@ -31,7 +31,7 @@ C=[
 ('B', 'Mummy', '2B', 'Summon Ancient Mummy', 'common', 'Mummy cannot attack unless a creature attacked you during the last turn.', '3/3'),
 ('B', 'Curse', '1B', 'Enchant Creature', 'common', 'Enchanted creature gets -2/-1.', ''),
 ('B', 'Poison the King', 'BB', 'Instant', 'uncommon', 'Bury target legend.', ''),
-('R', 'Fire Ball', '1R', 'Pyromancy Sorcery', 'common', 'Fire Ball deals 3 damage to target creature. If you control any Ancient cards, Fire Ball deals 5 damage instead.', ''),
+('R', 'Ball of Fire', '1R', 'Pyromancy Sorcery', 'common', 'Ball of Fire deals 3 damage to target creature. If you control any Ancient cards, Ball of Fire deals 5 damage instead.', ''),
 ('R', 'Billent', '2R', 'Summon Elemental', 'common', 'Billent cannot attack.\n{R}: Billent deals 1 damage to target attacking creature. Use this ability only once each turn.', '1/4'),
 ('R', 'Gable', 'R', 'Summon Elemental', 'common', 'If Gable is the target of a spell or effect, bury Gable.', '2/2'),
 ('R', 'Red Demon', '3R', 'Summon Demon', 'common', 'When Red Demon comes into play, it deals 1 damage to target creature or player. If you control any Ancient cards, it deals 2 damage instead.', '3/2'),

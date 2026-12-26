@@ -49,6 +49,7 @@
 - No mana sources that speed you up on turn one, and no effects that make spells free. Seath's Plume only helps Ancient spells.
 - Crystal Flask can be refilled once each turn, on any player's turn.
 - Earnest Clyde finds only Knights, Soldiers and Kings.
+- Names changed from the games because they read better: Ball of Fire (Fire Ball), Falling Water (Water Fall), Thedek's Flame (Flame), Thedek's Fire Spirit (Flame Spirit), Tree of the Dragon King.
 - Ice Blade stops you casting Pyromancy spells, as in the game.
 
 ## Progress

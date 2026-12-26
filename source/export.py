@@ -1,7 +1,7 @@
 import re,os,json,glob,uuid
 from xml.sax.saxutils import escape
 from PIL import Image,ImageDraw
-REPO='/home/claude/king-field-set'; VER=3
+REPO='/home/claude/king-field-set'; VER=3; NEWV={"Necron's Coliseum":4} # raise a card's number when its picture changes
 ns={'L':'Reshuffle your library afterwards.'}
 def rows(f):
     return [eval(l.rstrip(','),ns) for l in open(f).read().split('\n') if l.startswith("('")]
@@ -21,7 +21,7 @@ x=['<?xml version="1.0" encoding="UTF-8"?>','<cockatrice_carddatabase version="4
 def add(n,cost,t,ra,tx,pt,num,s,col=None,extra=''):
     col=O(cost) if col is None else col; ident=O(col+''.join(re.findall(r'\{([WUBRG])\}',tx))); q=re.findall(r'\d+|[WUBRG]',cost); m=mt(t)
     p=f'<layout>normal</layout><side>front</side><type>{t}</type><maintype>{m}</maintype>'+(f'<manacost>{cost}</manacost>' if cost else '')+f'<cmc>{sum(int(a) if a.isdigit() else 1 for a in q)}</cmc>'+(f'<colors>{col}</colors>' if col else '')+(f'<coloridentity>{ident}</coloridentity>' if ident else '')+(f'<pt>{pt}</pt>' if pt else '')
-    x.append(f'<card><name>{escape(n)}</name><text>{escape(tx)}</text><prop>{p}</prop><set rarity="{ra.split()[0]}" uuid="{uuid.uuid5(uuid.NAMESPACE_URL,"KFS"+n)}" num="{num}" picurl="{URL%s}">KFS</set>{extra}<tablerow>{row[m]}</tablerow></card>')
+    x.append(f'<card><name>{escape(n)}</name><text>{escape(tx)}</text><prop>{p}</prop><set rarity="{ra.split()[0]}" uuid="{uuid.uuid5(uuid.NAMESPACE_URL,"KFS"+n)}" num="{num}" picurl="{(URL%s).replace('?v=3','?v='+str(NEWV.get(n,3)))}">KFS</set>{extra}<tablerow>{row[m]}</tablerow></card>')
 for i,(k,n,c,t,r,tx,pt) in enumerate(cards,1):
     pic(FOLD[n],n,f'{REPO}/cards/{slug(n)}.jpg'); add(n,c,t,r,tx,pt,i,slug(n))
 BY={'Villager':[('David Silviera',2)],'Skeleton':[('Skull Master',0)],'Ghost Beast':[('Walwind',0)],'Black Flame Dragon':[('Thedek',2)],'Termite':[('Queen Termite',0),("Termite's Nest",0)],'Two-Headed Dragon':[('Shudom',0)],'One-Eyed Giant':[('Shaddam',0)],'Golem':[('Ungrund',0)]}

@@ -42,7 +42,7 @@ def _():
     for i in range(70):
         a,q=r.uniform(0,6.283),r.uniform(150,480); x,y=550+np.cos(a)*q,430+np.sin(a)*q*.8; s=r.uniform(8,30); t=a+1.4; c=(np.cos(t)*s,np.sin(t)*s); d.polygon([(x-c[0],y-c[1]),(x-c[1]*.22,y+c[0]*.22),(x+c[0],y+c[1]),(x+c[1]*.22,y-c[0]*.22)],fill=(225,245,255))
     return glowdraw(b,z,9,2,.8)
-@art('Water Fall')
+@art('Falling Water')
 def _():
     b=grade(crop(F('g2_movie202/0022'),.5,.5,1),.8,1.1); b=SC(b,Image.composite(fire_l(fl,560,1.4),NEW(),Image.linear_gradient('L').rotate(90).resize((W,H)).point(lambda v:max(0,min(255,int((150-v)*2.4)))))); z=NEW(); d=ImageDraw.Draw(z); r=rg(6)
     for i in range(520):
@@ -82,7 +82,7 @@ def _():
         for i,(x,y) in enumerate(P): k=34*(1-i/38); dm.ellipse((x-k,y-k,x+k,y+k),fill=255)
         for f in(-.6,0,.6): dm.line((x1,y1,x1+(1 if x1<550 else -1)*34*np.cos(f),y1+34*np.sin(f)-14),fill=255,width=9)
     e=ImageChops.subtract(m.filter(ImageFilter.GaussianBlur(9)),m); b=Image.composite(NEW((6,2,8)),b,m.filter(ImageFilter.GaussianBlur(2.5))); b=SC(b,ImageOps.colorize(e.point(lambda v:min(255,v*2)),(0,0,0),(190,20,50))); return eye(eye(b,505,835,(255,30,30),13),600,835,(255,30,30),13)
-@art('Flame')
+@art('Thedeks Flame')
 def _():
     b=grade(red(),.5); full=Image.new('L',(W,H)); d=ImageDraw.Draw(full)
     def feather(x0,y0,ang,L,w,bend,f=255):
@@ -139,7 +139,7 @@ shot('Valley of Garan','Kf3-garan-entrance',.5,.5,.98,1.2)
 shot('Lake Noel','Kf3-lake-noel-waterfall',.52,.55,.86,1.45)
 shot('Garrison Barracks','Kf1-basque-crize-barracks',.5,.5,.95,1.75)
 shot("Necrons Coliseum",'Kf2-coliseum-interior-throne',.55,.45,.88,1.6)
-shot('Tree of Dragon King','Kf3-dragon-king-tree-dialogue',.52,.5,.98,1.45)
+shot('Tree of the Dragon King','Kf3-dragon-king-tree-dialogue',.52,.5,.98,1.45)
 @art('Underworld Prison')
 def _():
     b=grade(crop(WK('Kf2-coliseum-interior-throne').convert('RGB'),.2,.45,.6),1.25,1.1); b=fig(b,'Kf2-skeleton-render',.66,.97,.56,(255,215,170),b=.8); z=Image.new('RGBA',(W,H)); d=ImageDraw.Draw(z)

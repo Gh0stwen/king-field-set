@@ -14,12 +14,12 @@ C=[
 ('W', 'Resist Fire', 'W', 'Instant', 'common', 'Target creature gets +0/+3 until end of turn. All damage dealt to that creature by red sources this turn is reduced to 0.', ''),
 ('U', 'Dispoison', 'U', 'Instant', 'common', "Untap target creature and destroy all enchantments on it.\nDraw a card at the beginning of the next turn's upkeep.", ''),
 ('U', 'Hovering Ice Storm', '1U', 'Enchant Creature', 'common', "Enchanted creature gets -2/-0.\nDuring the upkeep of enchanted creature's controller, Hovering Ice Storm deals 1 damage to that creature.", ''),
-('U', 'Water Fall', '1U', 'Interrupt', 'common', 'Counter target red or artifact spell.', ''),
+('U', 'Falling Water', '1U', 'Interrupt', 'common', 'Counter target red or artifact spell.', ''),
 ('U', 'Missile Shield', '1U', 'Enchantment', 'uncommon', 'Whenever you are damaged by a source other than an attacking creature, reduce that damage by 2.', ''),
 ('U', 'Warped Tornado', '2UU', 'Sorcery', 'uncommon', "Return target creature and all other creatures with the same power to owners' hands.", ''),
 ('B', 'Paralysis', '1B', 'Instant', 'common', "Target creature cannot attack, block, or use any abilities this turn.\nDraw a card at the beginning of the next turn's upkeep.", ''),
 ('B', 'Utter Darkness', '2B', 'Instant', 'common', 'Bury target creature with power no greater than 3. If you control any Ancient cards, bury target creature with power no greater than 5 instead.', ''),
-('R', 'Flame', '3R', 'Pyromancy Sorcery', 'rare', 'Flame deals 4 damage to target creature or player.\nDuring your upkeep, if Flame is in your graveyard, you may pay {3}{R}{R} to put Flame into your hand.', ''),
+('R', "Thedek's Flame", '3R', 'Pyromancy Sorcery', 'rare', "Thedek's Flame deals 4 damage to target creature or player.\nDuring your upkeep, if Thedek's Flame is in your graveyard, you may pay {3}{R}{R} to put Thedek's Flame into your hand.", ''),
 ('G', 'Stone', '1G', 'Sorcery', 'common', 'Stone deals 4 damage to target creature unless its controller pays {2}.', ''),
 ('G', 'Earth Wave', '2G', 'Sorcery', 'common', 'Creatures without flying cannot block this turn.', ''),
 ('M', 'Meteor', '3RG', 'Pyromancy Sorcery', 'rare', 'Meteor deals 6 damage to target creature and 2 damage to each other creature without flying.', ''),
@@ -33,9 +33,9 @@ C=[
 ('L', 'Lake Noel', '', 'Land', 'uncommon', 'Lake Noel comes into play tapped.\n{T}: Add {U} to your mana pool.\n{1}{U}, {T}: Target creature becomes unblockable until end of turn.', ''),
 ('L', "Mage's Lighthouse", '', 'Land', 'uncommon', '{T}: Add one colorless mana to your mana pool.\n{T}: Add {R}{R} to your mana pool. This mana may only be used to cast Pyromancy spells.', ''),
 ('L', "Termite's Nest", '', 'Land', 'uncommon', "Termite's Nest comes into play tapped.\n{T}: Add {G} to your mana pool.\n{4}{G}, {T}: Put a Termite token into play. Treat this token as a 1/1 green Insect creature.", ''),
-('L', "Necron's Coliseum", '', 'Legendary Land', 'rare', '{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Target creature you control and target creature target opponent controls each deal damage equal to their power to the other.', ''),
+('L', "Necron's Coliseum", '', 'Legendary Land', 'rare', '{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Choose target creature you control and target creature an opponent controls. Each deals damage equal to its power to the other.', ''),
 ('L', 'Verdite Castle', '', 'Legendary Land', 'rare', 'Verdite Castle comes into play tapped unless you pay 2 life.\n{T}: Add {W} or {B} to your mana pool. If you control any Kings, add {W}{B} to your mana pool instead.', ''),
-('L', 'Tree of Dragon King', '', 'Legendary Land', 'rare', 'Tree of Dragon King comes into play tapped.\n{T}: Add {G} to your mana pool.\n{3}, {T}: Draw a card. Use this ability only if you control any Ancient cards.', ''),
+('L', 'Tree of the Dragon King', '', 'Legendary Land', 'rare', 'Tree of the Dragon King comes into play tapped.\n{T}: Add {G} to your mana pool.\n{3}, {T}: Draw a card. Use this ability only if you control any Ancient cards.', ''),
 ]
 FL={}
 def sy(t): return re.sub(r'((?:\{\w\})+)',lambda m:'<sym>'+m[1].replace('{','').replace('}','')+'</sym>',t)

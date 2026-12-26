@@ -584,11 +584,11 @@
   "pt": ""
  },
  {
-  "name": "Fire Ball",
+  "name": "Ball of Fire",
   "cost": "1R",
   "type": "Pyromancy Sorcery",
   "rarity": "common",
-  "text": "Fire Ball deals 3 damage to target creature. If you control any Ancient cards, Fire Ball deals 5 damage instead.",
+  "text": "Ball of Fire deals 3 damage to target creature. If you control any Ancient cards, Ball of Fire deals 5 damage instead.",
   "pt": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "pt": ""
  },
  {
-  "name": "Water Fall",
+  "name": "Falling Water",
   "cost": "1U",
   "type": "Interrupt",
   "rarity": "common",
@@ -1272,11 +1272,11 @@
   "pt": ""
  },
  {
-  "name": "Flame",
+  "name": "Thedek's Flame",
   "cost": "3R",
   "type": "Pyromancy Sorcery",
   "rarity": "rare",
-  "text": "Flame deals 4 damage to target creature or player.\nDuring your upkeep, if Flame is in your graveyard, you may pay {3}{R}{R} to put Flame into your hand.",
+  "text": "Thedek's Flame deals 4 damage to target creature or player.\nDuring your upkeep, if Thedek's Flame is in your graveyard, you may pay {3}{R}{R} to put Thedek's Flame into your hand.",
   "pt": ""
  },
  {
@@ -1388,7 +1388,7 @@
   "cost": "",
   "type": "Legendary Land",
   "rarity": "rare",
-  "text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Target creature you control and target creature target opponent controls each deal damage equal to their power to the other.",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Choose target creature you control and target creature an opponent controls. Each deals damage equal to its power to the other.",
   "pt": ""
  },
  {
@@ -1400,11 +1400,11 @@
   "pt": ""
  },
  {
-  "name": "Tree of Dragon King",
+  "name": "Tree of the Dragon King",
   "cost": "",
   "type": "Legendary Land",
   "rarity": "rare",
-  "text": "Tree of Dragon King comes into play tapped.\n{T}: Add {G} to your mana pool.\n{3}, {T}: Draw a card. Use this ability only if you control any Ancient cards.",
+  "text": "Tree of the Dragon King comes into play tapped.\n{T}: Add {G} to your mana pool.\n{3}, {T}: Draw a card. Use this ability only if you control any Ancient cards.",
   "pt": ""
  },
  {
@@ -1424,11 +1424,11 @@
   "pt": "2/3"
  },
  {
-  "name": "Thedek's Flame Spirit",
+  "name": "Thedek's Fire Spirit",
   "cost": "2R",
   "type": "Summon Elemental",
   "rarity": "common",
-  "text": "Thedek's Flame Spirit cannot attack.\nDuring your upkeep, Thedek's Flame Spirit deals 1 damage to target opponent.",
+  "text": "Thedek's Fire Spirit cannot attack.\nDuring your upkeep, Thedek's Fire Spirit deals 1 damage to target opponent.",
   "pt": "0/4"
  },
  {

@@ -10,7 +10,7 @@ L='Reshuffle your library afterwards.'
 C=[
 ('R', 'Cable', '1R', 'Summon Elemental', 'common', 'When Cable is put into the graveyard from play, it deals 2 damage to target creature.', '1/2'),
 ('R', 'Virulent', '2R', 'Summon Elemental', 'common', 'Virulent gets +1/+1 as long as you control any Wizards.\nIf Virulent is damaged by an artifact source, bury Virulent.', '2/3'),
-('R', "Thedek's Flame Spirit", '2R', 'Summon Elemental', 'common', "Thedek's Flame Spirit cannot attack.\nDuring your upkeep, Thedek's Flame Spirit deals 1 damage to target opponent.", '0/4'),
+('R', "Thedek's Fire Spirit", '2R', 'Summon Elemental', 'common', "Thedek's Fire Spirit cannot attack.\nDuring your upkeep, Thedek's Fire Spirit deals 1 damage to target opponent.", '0/4'),
 ('R', 'Wind Candlestick', '1R', 'Summon Elemental', 'uncommon', 'Wind Candlestick cannot attack or block unless any Pyromancy cards are in your graveyard.', '4/4'),
 ('R', "Harvine's Sacred Flame", '2R', 'Enchantment', 'rare', "Whenever you successfully cast a Pyromancy spell, Harvine's Sacred Flame deals 2 damage to target creature or player.\nAll Elementals you control can attack and block even if they normally cannot.", ''),
 ('M', 'Raffy Foss', 'UB', 'Summon Elf Legend', 'uncommon', '{1}, {T}: Reveal the top two cards of your library to all players. Target opponent chooses one of them. Put that card into your hand and the other into your graveyard.', '1/2'),
