@@ -60,7 +60,7 @@
   "cost": "2UU",
   "type": "Summon Champion Legend",
   "rarity": "mythic rare",
-  "text": "When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target non-land permanent.",
+  "text": "When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target nonland permanent.",
   "pt": "3/3"
  },
  {
@@ -188,7 +188,7 @@
   "cost": "2",
   "type": "Artifact Creature",
   "rarity": "common",
-  "text": "Counts as a Skeleton\nCreatures blocked by Skull Trap do not untap during their controller's next untap phase.",
+  "text": "Counts as a Skeleton\n{1}, Sacrifice Skull Trap: Remove target attacking creature from combat.",
   "pt": "1/3"
  },
  {
@@ -274,8 +274,8 @@
  {
   "name": "Galth Fee",
   "cost": "3B",
-  "type": "Summon Demon Legend",
-  "rarity": "rare",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "uncommon",
   "text": "Whenever Galth Fee is blocked by any creature, he deals 2 damage to that creature.\nDuring your upkeep, Galth Fee deals 1 damage to you.",
   "pt": "3/3"
  },
@@ -396,7 +396,7 @@
   "cost": "",
   "type": "Land",
   "rarity": "rare",
-  "text": "Comes into play tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Return target Skeleton card from your graveyard to your hand.",
+  "text": "Royal Cemetery comes into play tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Return target Skeleton card from your graveyard to your hand.",
   "pt": ""
  },
  {
@@ -418,7 +418,7 @@
  {
   "name": "Verdite Armored Infantry",
   "cost": "3W",
-  "type": "Summon Soldiers",
+  "type": "Summon Soldier",
   "rarity": "common",
   "text": "As long as you control any other Soldiers, Verdite Armored Infantry gets +2/+0.",
   "pt": "2/4"
@@ -562,7 +562,7 @@
  {
   "name": "Mummy",
   "cost": "2B",
-  "type": "Summon Mummy",
+  "type": "Summon Ancient Mummy",
   "rarity": "common",
   "text": "Mummy cannot attack unless a creature attacked you during the last turn.",
   "pt": "3/3"
@@ -612,7 +612,7 @@
   "cost": "3R",
   "type": "Summon Demon",
   "rarity": "common",
-  "text": "When Red Demon comes into play, it deals 1 damage to target creature or player.",
+  "text": "When Red Demon comes into play, it deals 1 damage to target creature or player. If you control any Ancient cards, it deals 2 damage instead.",
   "pt": "3/2"
  },
  {
@@ -666,7 +666,7 @@
  {
   "name": "Dragon Tree Leaf",
   "cost": "1G",
-  "type": "Instant",
+  "type": "Ancient Instant",
   "rarity": "common",
   "text": "Destroy target enchantment.\nGain 3 life.",
   "pt": ""
@@ -764,14 +764,14 @@
   "cost": "3W",
   "type": "Summon Noble Legend",
   "rarity": "uncommon",
-  "text": "When Earnest Clyde comes into play, look at the top five cards of your library. Put all Soldier cards from among them into your hand and the rest on the bottom of your library.",
+  "text": "When Earnest Clyde comes into play, look at the top five cards of your library. Put all Knight, Soldier, and King cards from among them into your hand and the rest on the bottom of your library.",
   "pt": "2/3"
  },
  {
   "name": "Nola Bagil",
   "cost": "1W",
   "type": "Summon Townsfolk Legend",
-  "rarity": "uncommon",
+  "rarity": "rare",
   "text": "{1}, Sacrifice Nola Bagil: Target creature permanently loses all abilities and becomes white.",
   "pt": "1/2"
  },
@@ -796,7 +796,7 @@
   "cost": "3W",
   "type": "Summon Spirit",
   "rarity": "common",
-  "text": "Gatekeeper can block any number of creatures.",
+  "text": "Gatekeeper can block any number of creatures.\nGatekeeper gets +0/+2 as long as you control any Ancient artifacts.",
   "pt": "2/5"
  },
  {
@@ -820,7 +820,7 @@
   "cost": "3U",
   "type": "Summon Elf Legend",
   "rarity": "rare",
-  "text": "Whenever you successfully cast an Ancient instant or sorcery, you may pay {2}{U}. If you do, copy that spell. You may choose new targets for the copy.",
+  "text": "Whenever you successfully cast an Ancient instant, interrupt, or sorcery, you may pay {2}{U}. If you do, copy that spell. You may choose new targets for the copy.",
   "pt": "2/4"
  },
  {
@@ -970,7 +970,7 @@
  {
   "name": "Skeleton of the Giant",
   "cost": "3R",
-  "type": "Summon Skeleton Giant Legend",
+  "type": "Summon Ancient Skeleton Giant Legend",
   "rarity": "uncommon",
   "text": "When Skeleton of the Giant comes into play, you may destroy target artifact or Golem.",
   "pt": "3/3"
@@ -980,7 +980,7 @@
   "cost": "2R",
   "type": "Summon Dwarf Legend",
   "rarity": "uncommon",
-  "text": "{T}, Tap an untapped artifact you control: Target creature gets +2/+2 until end of turn.",
+  "text": "{T}, Tap an untapped artifact you control: Target creature gets +2/+2 until end of turn. If that artifact is Ancient, the creature gets +3/+3 instead.",
   "pt": "1/3"
  },
  {
@@ -1042,7 +1042,7 @@
  {
   "name": "John Creel",
   "cost": "2G",
-  "type": "Summon Guardian Legend",
+  "type": "Summon Elf Guardian Legend",
   "rarity": "rare",
   "text": "No more than two creatures can attack you each turn.",
   "pt": "1/4"
@@ -1091,7 +1091,7 @@
   "name": "Hell Worm",
   "cost": "2G",
   "type": "Summon Worm",
-  "rarity": "common",
+  "rarity": "uncommon",
   "text": "When Hell Worm comes into play, sacrifice a land.\nWhen Hell Worm is put into the graveyard from play, search your library for up to two basic land cards and put them into play tapped. Reshuffle your library afterwards.",
   "pt": "4/4"
  },
@@ -1099,7 +1099,7 @@
   "name": "Scorpion",
   "cost": "2G",
   "type": "Summon Scorpion",
-  "rarity": "common",
+  "rarity": "uncommon",
   "text": "Whenever Scorpion damages a creature or player, it deals 2 damage to that creature or player at the beginning of the next turn's upkeep.",
   "pt": "2/2"
  },
@@ -1182,5 +1182,469 @@
   "rarity": "common",
   "text": "Counts as an Insect\n{2}, Sacrifice Mecha-Termite: Destroy target artifact.",
   "pt": "1/2"
+ },
+ {
+  "name": "Homing Flash",
+  "cost": "3W",
+  "type": "Instant",
+  "rarity": "uncommon",
+  "text": "Homing Flash deals 5 damage divided any way you choose among any number of target attacking or blocking creatures.",
+  "pt": ""
+ },
+ {
+  "name": "Healing",
+  "cost": "W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Gain 4 life. If you control any Wizards, gain 7 life instead.",
+  "pt": ""
+ },
+ {
+  "name": "Light",
+  "cost": "1W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "All black creatures get -1/-1 until end of turn.\nDraw a card at the beginning of the next turn's upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "Resist Fire",
+  "cost": "W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Target creature gets +0/+3 until end of turn. All damage dealt to that creature by red sources this turn is reduced to 0.",
+  "pt": ""
+ },
+ {
+  "name": "Dispoison",
+  "cost": "U",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Untap target creature and destroy all enchantments on it.\nDraw a card at the beginning of the next turn's upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "Hovering Ice Storm",
+  "cost": "1U",
+  "type": "Enchant Creature",
+  "rarity": "common",
+  "text": "Enchanted creature gets -2/-0.\nDuring the upkeep of enchanted creature's controller, Hovering Ice Storm deals 1 damage to that creature.",
+  "pt": ""
+ },
+ {
+  "name": "Water Fall",
+  "cost": "1U",
+  "type": "Interrupt",
+  "rarity": "common",
+  "text": "Counter target red or artifact spell.",
+  "pt": ""
+ },
+ {
+  "name": "Missile Shield",
+  "cost": "1U",
+  "type": "Enchantment",
+  "rarity": "uncommon",
+  "text": "Whenever you are damaged by a source other than an attacking creature, reduce that damage by 2.",
+  "pt": ""
+ },
+ {
+  "name": "Warped Tornado",
+  "cost": "2UU",
+  "type": "Sorcery",
+  "rarity": "uncommon",
+  "text": "Return target creature and all other creatures with the same power to owners' hands.",
+  "pt": ""
+ },
+ {
+  "name": "Paralysis",
+  "cost": "1B",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Target creature cannot attack, block, or use any abilities this turn.\nDraw a card at the beginning of the next turn's upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "Utter Darkness",
+  "cost": "2B",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Bury target creature with power no greater than 3. If you control any Ancient cards, bury target creature with power no greater than 5 instead.",
+  "pt": ""
+ },
+ {
+  "name": "Flame",
+  "cost": "3R",
+  "type": "Pyromancy Sorcery",
+  "rarity": "rare",
+  "text": "Flame deals 4 damage to target creature or player.\nDuring your upkeep, if Flame is in your graveyard, you may pay {3}{R}{R} to put Flame into your hand.",
+  "pt": ""
+ },
+ {
+  "name": "Stone",
+  "cost": "1G",
+  "type": "Sorcery",
+  "rarity": "common",
+  "text": "Stone deals 4 damage to target creature unless its controller pays {2}.",
+  "pt": ""
+ },
+ {
+  "name": "Earth Wave",
+  "cost": "2G",
+  "type": "Sorcery",
+  "rarity": "common",
+  "text": "Creatures without flying cannot block this turn.",
+  "pt": ""
+ },
+ {
+  "name": "Meteor",
+  "cost": "3RG",
+  "type": "Pyromancy Sorcery",
+  "rarity": "rare",
+  "text": "Meteor deals 6 damage to target creature and 2 damage to each other creature without flying.",
+  "pt": ""
+ },
+ {
+  "name": "Seath's Holy Water",
+  "cost": "3WU",
+  "type": "Ancient Sorcery",
+  "rarity": "rare",
+  "text": "Seath's Holy Water deals 2 damage to each creature target opponent controls. Gain 4 life.",
+  "pt": ""
+ },
+ {
+  "name": "Quist",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "Quist comes into play tapped.\nWhen Quist comes into play, gain 1 life.\n{T}: Add {W} or {U} to your mana pool.",
+  "pt": ""
+ },
+ {
+  "name": "Underworld Prison",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "Underworld Prison comes into play tapped.\nWhen Underworld Prison comes into play, gain 1 life.\n{T}: Add {U} or {B} to your mana pool.",
+  "pt": ""
+ },
+ {
+  "name": "Passage of Death",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "Passage of Death comes into play tapped.\nWhen Passage of Death comes into play, gain 1 life.\n{T}: Add {B} or {R} to your mana pool.",
+  "pt": ""
+ },
+ {
+  "name": "Valley of Garan",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "Valley of Garan comes into play tapped.\nWhen Valley of Garan comes into play, gain 1 life.\n{T}: Add {R} or {G} to your mana pool.",
+  "pt": ""
+ },
+ {
+  "name": "Ralugo",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "Ralugo comes into play tapped.\nWhen Ralugo comes into play, gain 1 life.\n{T}: Add {G} or {W} to your mana pool.",
+  "pt": ""
+ },
+ {
+  "name": "Garrison Barracks",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "Garrison Barracks comes into play tapped.\n{T}: Add {W} to your mana pool.\n{1}{W}, {T}: Target Soldier gets +1/+2 until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Lake Noel",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "Lake Noel comes into play tapped.\n{T}: Add {U} to your mana pool.\n{1}{U}, {T}: Target creature becomes unblockable until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Mage's Lighthouse",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{T}: Add {R}{R} to your mana pool. This mana may only be used to cast Pyromancy spells.",
+  "pt": ""
+ },
+ {
+  "name": "Termite's Nest",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "Termite's Nest comes into play tapped.\n{T}: Add {G} to your mana pool.\n{4}{G}, {T}: Put a Termite token into play. Treat this token as a 1/1 green Insect creature.",
+  "pt": ""
+ },
+ {
+  "name": "Necron's Coliseum",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Target creature you control and target creature target opponent controls each deal damage equal to their power to the other.",
+  "pt": ""
+ },
+ {
+  "name": "Verdite Castle",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "Verdite Castle comes into play tapped unless you pay 2 life.\n{T}: Add {W} or {B} to your mana pool. If you control any Kings, add {W}{B} to your mana pool instead.",
+  "pt": ""
+ },
+ {
+  "name": "Tree of Dragon King",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "Tree of Dragon King comes into play tapped.\n{T}: Add {G} to your mana pool.\n{3}, {T}: Draw a card. Use this ability only if you control any Ancient cards.",
+  "pt": ""
+ },
+ {
+  "name": "Cable",
+  "cost": "1R",
+  "type": "Summon Elemental",
+  "rarity": "common",
+  "text": "When Cable is put into the graveyard from play, it deals 2 damage to target creature.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Virulent",
+  "cost": "2R",
+  "type": "Summon Elemental",
+  "rarity": "common",
+  "text": "Virulent gets +1/+1 as long as you control any Wizards.\nIf Virulent is damaged by an artifact source, bury Virulent.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Thedek's Flame Spirit",
+  "cost": "2R",
+  "type": "Summon Elemental",
+  "rarity": "common",
+  "text": "Thedek's Flame Spirit cannot attack.\nDuring your upkeep, Thedek's Flame Spirit deals 1 damage to target opponent.",
+  "pt": "0/4"
+ },
+ {
+  "name": "Wind Candlestick",
+  "cost": "1R",
+  "type": "Summon Elemental",
+  "rarity": "uncommon",
+  "text": "Wind Candlestick cannot attack or block unless any Pyromancy cards are in your graveyard.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Harvine's Sacred Flame",
+  "cost": "2R",
+  "type": "Enchantment",
+  "rarity": "rare",
+  "text": "Whenever you successfully cast a Pyromancy spell, Harvine's Sacred Flame deals 2 damage to target creature or player.\nAll Elementals you control can attack and block even if they normally cannot.",
+  "pt": ""
+ },
+ {
+  "name": "Raffy Foss",
+  "cost": "UB",
+  "type": "Summon Elf Legend",
+  "rarity": "uncommon",
+  "text": "{1}, {T}: Reveal the top two cards of your library to all players. Target opponent chooses one of them. Put that card into your hand and the other into your graveyard.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Priscilla Gomez",
+  "cost": "GW",
+  "type": "Summon Townsfolk Legend",
+  "rarity": "uncommon",
+  "text": "Priscilla Gomez cannot attack.\n{T}: Target creature gets +1/+1 until end of turn. If that creature is a Plant, it gets +3/+3 instead.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Maze Temple of Orladin",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{T}: Add one mana of any color to your mana pool. Use it only to cast Ancient spells.\n{3}, {T}: Untap target attacking creature. It neither deals nor receives combat damage this turn.",
+  "pt": ""
+ },
+ {
+  "name": "Guyra's Dimension",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "Guyra's Dimension comes into play tapped.\n{T}: Add {B} to your mana pool.\n{2}{B}, {T}: Exile target creature you control. Return that creature to play at end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Palace of the Wind",
+  "cost": "",
+  "type": "Legendary Land",
+  "rarity": "rare",
+  "text": "Palace of the Wind comes into play tapped.\n{T}: Add {U} or {R} to your mana pool.\nAs long as Palace of the Wind is untapped, creatures without flying that attack you get -1/-0.",
+  "pt": ""
+ },
+ {
+  "name": "Figure of Seath",
+  "cost": "4",
+  "type": "Ancient Artifact",
+  "rarity": "rare",
+  "text": "If damage would reduce your life total to 0 or less, exile Figure of Seath and your life total becomes 5 instead.",
+  "pt": ""
+ },
+ {
+  "name": "Ichrius' Key",
+  "cost": "2",
+  "type": "Ancient Artifact",
+  "rarity": "rare",
+  "text": "{2}, {T}, Sacrifice Ichrius' Key: Search your library for a Legendary Land card and put that land into play. Reshuffle your library afterwards.",
+  "pt": ""
+ },
+ {
+  "name": "Seath's Plume",
+  "cost": "3",
+  "type": "Ancient Artifact",
+  "rarity": "rare",
+  "text": "{T}, Sacrifice Seath's Plume: Your Ancient spells cost {2} less to play this turn.",
+  "pt": ""
+ },
+ {
+  "name": "Lightning Helm",
+  "cost": "4",
+  "type": "Artifact",
+  "rarity": "rare",
+  "text": "Whenever a creature attacks you, Lightning Helm deals 1 damage to it.",
+  "pt": ""
+ },
+ {
+  "name": "Triple Fang",
+  "cost": "4",
+  "type": "Artifact",
+  "rarity": "rare",
+  "text": "{3}, {T}: Triple Fang deals 1 damage to each of up to three target creatures.",
+  "pt": ""
+ },
+ {
+  "name": "Arbalest",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{2}, {T}: Arbalest deals 1 damage to target creature. If you control any Elves, it deals 2 damage instead.",
+  "pt": ""
+ },
+ {
+  "name": "Harvine's Flute",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{2}, {T}: Target creature gains flying until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Dragon Cup",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{2}, {T}, Sacrifice Dragon Cup: Shuffle your graveyard into your library. Gain 3 life.",
+  "pt": ""
+ },
+ {
+  "name": "Seath's Armor",
+  "cost": "2",
+  "type": "Ancient Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}: Prevent up to 2 damage to any creature.",
+  "pt": ""
+ },
+ {
+  "name": "Moon Stone",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}, Sacrifice Moon Stone: Add two colorless mana to your mana pool. Play this ability as an interrupt.",
+  "pt": ""
+ },
+ {
+  "name": "Shadow Blade",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}: Target creature gets +3/-2 until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Ice Blade",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "You cannot cast Pyromancy spells.\n{2}, {T}: Target attacking or blocking creature gets -3/-0 until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Flame Sword",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}: Target creature gets +1/+0 and gains first strike until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Phantom Rod",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}, Sacrifice Phantom Rod: Search your library for a basic land card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
+  "pt": ""
+ },
+ {
+  "name": "Wilfred Light",
+  "cost": "1GW",
+  "type": "Summon Merchant Legend",
+  "rarity": "rare",
+  "text": "When Wilfred Light comes into play, exile the top four cards of your library face up.\n{2}: Put one of the cards exiled by Wilfred Light into your hand. Use this ability only once each turn.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Seath's Sword",
+  "cost": "4",
+  "type": "Ancient Artifact",
+  "rarity": "rare",
+  "text": "{2}, {T}: All damage dealt to target creature by creatures this turn is reduced to 0.",
+  "pt": ""
+ },
+ {
+  "name": "Dragon Sword",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "rare",
+  "text": "{1}, {T}: Target creature gets +1/+1 until end of turn.\n{4}, Sacrifice Dragon Sword: Search your library for Moonlight Sword and put it into your hand. Reshuffle your library afterwards.",
+  "pt": ""
+ },
+ {
+  "name": "Crystal Flask",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "Crystal Flask does not untap during your untap phase.\n{T}: Gain 3 life.\n{3}: Untap Crystal Flask. Use this ability only once each turn.",
+  "pt": ""
+ },
+ {
+  "name": "Moon Gate",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{2}, {T}: Return target creature you control to owner's hand.",
+  "pt": ""
+ },
+ {
+  "name": "Earth Herb",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}, Sacrifice Earth Herb: Prevent up to 3 damage to any creature or player.",
+  "pt": ""
  }
 ]

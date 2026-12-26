@@ -17,7 +17,7 @@ C=[
 ('U', 'Tarn', '3U', 'Summon Ice Golem', 'common', "Any creature damaged by Tarn does not untap during its controller's next untap phase.", '2/4'),
 ('U', 'Walwind', '4UU', 'Ancient Sorcery', 'rare', "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying.", ''),
 ('B', 'Reinhardt III', '2BB', 'Summon King Legend', 'mythic rare', 'Trample\nDuring your upkeep, sacrifice another creature or Reinhardt III deals 3 damage to you.\n{2}{B}: Regenerate', '5/5'),
-('B', 'Galth Fee', '3B', 'Summon Demon Legend', 'rare', 'Whenever Galth Fee is blocked by any creature, he deals 2 damage to that creature.\nDuring your upkeep, Galth Fee deals 1 damage to you.', '3/3'),
+('B', 'Galth Fee', '3B', 'Summon Ancient Demon Legend', 'uncommon', 'Whenever Galth Fee is blocked by any creature, he deals 2 damage to that creature.\nDuring your upkeep, Galth Fee deals 1 damage to you.', '3/3'),
 ('B', 'Scythe Skeleton', '3B', 'Summon Skeleton', 'uncommon', '{B}, {T}: Target creature gets -2/-0 until end of turn.', '3/2'),
 ('B', 'Death Fighter', '3B', 'Summon Soldier', 'common', 'When Death Fighter comes into play, you may return target Soldier or Skeleton card from your graveyard to your hand.', '2/2'),
 ('B', 'Evil Dark Magician', '3B', 'Summon Wizard', 'rare', '{3}{B}, {T}: Take target creature from any graveyard and put it into play under your control. If you lose control of Evil Dark Magician or he leaves play, bury that creature.', '1/3'),
@@ -32,7 +32,7 @@ C=[
 ('M', 'King Alfred', '3WB', 'Summon King Legend', 'rare', 'First strike\nWhen King Alfred is put into the graveyard from play, search your library for Moonlight Sword and put it into your hand. Reshuffle your library afterwards.', '5/4'),
 ('A', 'Excellector', '2', 'Ancient Artifact', 'mythic rare', '{1}, {T}: Target creature gets +1/+1 until end of turn for each Ancient card you control.', ''),
 ('A', 'Truth Mirror', '2', 'Artifact', 'uncommon', "{1}, {T}: Look at target player's hand.\n{2}, Sacrifice Truth Mirror: Draw a card.", ''),
-('L', 'Royal Cemetery', '', 'Land', 'rare', 'Comes into play tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Return target Skeleton card from your graveyard to your hand.', ''),
+('L', 'Royal Cemetery', '', 'Land', 'rare', 'Royal Cemetery comes into play tapped.\n{T}: Add {B} to your mana pool.\n{3}{B}, {T}: Return target Skeleton card from your graveyard to your hand.', ''),
 ]
 FL={}
 def sy(t): return re.sub(r'((?:\{\w\})+)',lambda m:'<sym>'+m[1].replace('{','').replace('}','')+'</sym>',t)

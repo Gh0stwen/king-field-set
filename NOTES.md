@@ -25,7 +25,7 @@
 - Gain 3 life. / Draw one extra card during your draw phase.
 - Your Z spells cost {1} less to play.
 - Draw a card at the beginning of the next turn's upkeep.
-- Power no greater than 3. / non-land
+- Power no greater than 3. / nonland
 - You may choose to play X whenever you could play an instant.
 - Whenever you successfully cast an Ancient spell, ...
 - X comes into play tapped. / {T}: Add {R} to your mana pool. Play this ability as an interrupt.
@@ -44,11 +44,19 @@
 - Characters need art of a person, not an object. Don't use the same model on two cards when there is another choice.
 - Every set needs some enchantment removal and mana rocks.
 - Garan Tess is a dwarf.
+- Ancient should show up on about 25% of the cards (51 of 206 now), by type or in the text. Not overbearing.
+- Gainlands are the standard kind: enter tapped, gain 1 life.
+- No mana sources that speed you up on turn one, and no effects that make spells free. Seath's Plume only helps Ancient spells.
+- Crystal Flask can be refilled once each turn, on any player's turn.
+- Earnest Clyde finds only Knights, Soldiers and Kings.
+- Ice Blade stops you casting Pyromancy spells, as in the game.
 
 ## Progress
-148 cards and 8 tokens are done. About 52 slots are left for spells, equipment, items and lands. The plan doc lists what is still missing.
+All 206 cards and 8 tokens are done. Next: a full review in Cockatrice, then the Draftmancer file.
 
 ## Art stand-ins to replace if better pictures turn up
-- Batches 1 and 2: Skull Master, Skull Trap, Old Hand, Queen Termite, Seath's Fountain, Galth Fee, Evil Dark Magician, and the painted warriors on Houser, Jean and Lyle.
-- Batch 3: Gable, Red Demon, Undead Born, Ivil Napaja, High-Elf Artisan, Tower of Prayer and most spell effects.
-- Batch 4: Noel Forester, Bishop, Ichrius, Calmathar, Ungrund, Shaddam, King Harvine, Reinhardt's Black Knight, Soldier of Necron, Dragomaster, Bitt, the Mecha monsters, Skeleton of the Giant, Garan Tess and the One-Eyed Giant token.
+- Batches 1 and 2: Skull Trap, Old Hand, Queen Termite, Seath's Fountain, Galth Fee, Evil Dark Magician, and the painted warriors on Houser, Jean and Lyle.
+- Batch 3: Red Demon, Undead Born, Ivil Napaja, High-Elf Artisan, Tower of Prayer and most spell effects.
+- Batch 4: Noel Forester, Bishop, Ichrius, Calmathar, Ungrund, Shaddam, King Harvine, Reinhardt's Black Knight, Soldier of Necron, Dragomaster, the Mecha monsters, Skeleton of the Giant, Garan Tess and the One-Eyed Giant token.
+- Batch 5: Garrison Barracks, Underworld Prison, Passage of Death, Mage's Lighthouse, Verdite Castle (a painting) and the spell effects.
+- Batch 6: Cable and Gable use other models. Wind Candlestick, Harvine's Sacred Flame and the hall in Palace of the Wind were drawn for this set.

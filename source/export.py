@@ -1,11 +1,11 @@
 import re,os,json,glob,uuid
 from xml.sax.saxutils import escape
 from PIL import Image,ImageDraw
-REPO='/home/claude/king-field-set'; VER=2
+REPO='/home/claude/king-field-set'; VER=3
 ns={'L':'Reshuffle your library afterwards.'}
 def rows(f):
     return [eval(l.rstrip(','),ns) for l in open(f).read().split('\n') if l.startswith("('")]
-parts=[(f,rows(f)) for f in ('mk25.py','mk50.py','mk91.py','mk147.py')]; cards=[c for _,p in parts for c in p]; FOLD={c[1]:'kfs'+f[2:-3] for f,p in parts for c in p}; src=open('mktok.py').read(); toks=eval(re.search(r'^C=(\[.*\])$',src,re.M)[1]); COL=eval(re.search(r'^COL=(\{.*\})$',src,re.M)[1])
+parts=[(f,rows(f)) for f in ('mk25.py','mk50.py','mk91.py','mk147.py','mk176.py','mk186.py','mk200.py','mk206.py')]; cards=[c for _,p in parts for c in p]; FOLD={c[1]:'kfs'+f[2:-3] for f,p in parts for c in p}; src=open('mktok.py').read(); toks=eval(re.search(r'^C=(\[.*\])$',src,re.M)[1]); COL=eval(re.search(r'^COL=(\{.*\})$',src,re.M)[1])
 slug=lambda n:re.sub(r'[^a-z0-9]+','-',n.lower().replace("'",'')).strip('-')
 def pic(d,n,out):
     im=Image.open(f"{d}/{n.replace(chr(39),'')}.png").convert('RGB')
@@ -24,7 +24,7 @@ def add(n,cost,t,ra,tx,pt,num,s,col=None,extra=''):
     x.append(f'<card><name>{escape(n)}</name><text>{escape(tx)}</text><prop>{p}</prop><set rarity="{ra.split()[0]}" uuid="{uuid.uuid5(uuid.NAMESPACE_URL,"KFS"+n)}" num="{num}" picurl="{URL%s}">KFS</set>{extra}<tablerow>{row[m]}</tablerow></card>')
 for i,(k,n,c,t,r,tx,pt) in enumerate(cards,1):
     pic(FOLD[n],n,f'{REPO}/cards/{slug(n)}.jpg'); add(n,c,t,r,tx,pt,i,slug(n))
-BY={'Villager':[('David Silviera',2)],'Skeleton':[('Skull Master',0)],'Ghost Beast':[('Walwind',0)],'Black Flame Dragon':[('Thedek',2)],'Termite':[('Queen Termite',0)],'Two-Headed Dragon':[('Shudom',0)],'One-Eyed Giant':[('Shaddam',0)],'Golem':[('Ungrund',0)]}
+BY={'Villager':[('David Silviera',2)],'Skeleton':[('Skull Master',0)],'Ghost Beast':[('Walwind',0)],'Black Flame Dragon':[('Thedek',2)],'Termite':[('Queen Termite',0),("Termite's Nest",0)],'Two-Headed Dragon':[('Shudom',0)],'One-Eyed Giant':[('Shaddam',0)],'Golem':[('Ungrund',0)]}
 for i,(k,n,_,t,r,tx,pt) in enumerate(toks,1):
     pic('kfstok',n,f'{REPO}/cards/token-{slug(n)}.jpg'); nm=n+' (KFS)' if n in('Skeleton','Two-Headed Dragon') else n
     add(nm,'',t,r,tx,pt,f'T{i}','token-'+slug(n),D[COL[n]],''.join('<reverse-related'+(f' count="{q}"' if q else '')+f'>{b}</reverse-related>' for b,q in BY[n])+'<token>1</token>')

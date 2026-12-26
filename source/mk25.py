@@ -15,7 +15,7 @@ C=[
 ('U', 'Refma', '1U', 'Summon Elf Spirit', 'common', "Flying\nWhenever Refma damages a player, tap target land that player controls. That land does not untap during its controller's next untap phase.", '1/2'),
 ('U', 'Leon Shore', '2U', 'Summon Elf Legend', 'rare', '{3}{U}, {T}, Sacrifice an artifact: Search your library for an Ancient artifact card and put it into play. Reshuffle your library afterwards.', '1/3'),
 ('U', 'Refusal', '1UU', 'Ancient Interrupt', 'rare', 'Counter target spell. Prevent all damage dealt to you this turn.', ''),
-('U', 'Alexander', '2UU', 'Summon Champion Legend', 'mythic rare', 'When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target non-land permanent.', '3/3'),
+('U', 'Alexander', '2UU', 'Summon Champion Legend', 'mythic rare', 'When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target nonland permanent.', '3/3'),
 ('B', 'Restless Bones of Melanat', '1B', 'Summon Skeleton', 'common', 'Restless Bones of Melanat attacks each turn if able.\n{B}: Regenerate', '2/2'),
 ('B', 'Skull Master', '2BB', 'Summon Skeleton', 'rare', 'All other Skeletons you control get +1/+1.\n{1}{B}, {T}: Put a Skeleton token into play. Treat this token as a 1/1 black creature.\nIf Skull Master is damaged by a red source, bury Skull Master.', '2/2'),
 ('B', 'Old Hand', '2B', 'Summon Skeleton Pirate Legend', 'uncommon', 'When Old Hand is put into the graveyard from play, you may search your library for an artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.', '2/2'),
@@ -31,7 +31,7 @@ C=[
 ('M', 'Lyle Forester', '1WUR', 'Summon Champion Legend', 'mythic rare', 'First strike\nYour Ancient spells cost {1} less to play.\nLyle gets +1/+1 for each Ancient card you control.', '3/3'),
 ('A', 'Moonlight Sword', '3', 'Ancient Artifact', 'mythic rare', '{1}, {T}: Target creature gets +3/+3 and gains first strike until end of turn.\n{1}, {T}: Bury target white Dragon.', ''),
 ('A', 'Dark Slayer', '3', 'Ancient Artifact', 'mythic rare', '{1}, {T}: Target creature gets +2/+2 and gains protection from the color of your choice other than white until end of turn.\n{1}, {T}: Bury target black Dragon.', ''),
-('A', 'Skull Trap', '2', 'Artifact Creature', 'common', "Counts as a Skeleton\nCreatures blocked by Skull Trap do not untap during their controller's next untap phase.", '1/3'),
+('A', 'Skull Trap', '2', 'Artifact Creature', 'common', 'Counts as a Skeleton\n{1}, Sacrifice Skull Trap: Remove target attacking creature from combat.', '1/3'),
 ('L', "Seath's Fountain", '', 'Land', 'uncommon', '{T}: Add one colorless mana to your mana pool.\n{2}, {T}: Gain 2 life.', ''),
 ]
 FL={"Restless Bones of Melanat":'"They can be revived until they are completely destroyed."'}
