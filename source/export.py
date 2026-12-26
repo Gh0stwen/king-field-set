@@ -1,11 +1,11 @@
 import re,os,json,glob,uuid
 from xml.sax.saxutils import escape
 from PIL import Image,ImageDraw
-REPO='/home/claude/king-field-set'; VER=1
+REPO='/home/claude/king-field-set'; VER=2
 ns={'L':'Reshuffle your library afterwards.'}
 def rows(f):
     return [eval(l.rstrip(','),ns) for l in open(f).read().split('\n') if l.startswith("('")]
-cards=rows('mk25.py')+rows('mk50.py'); src=open('mktok.py').read(); toks=eval(re.search(r'^C=(\[.*\])$',src,re.M)[1]); COL=eval(re.search(r'^COL=(\{.*\})$',src,re.M)[1])
+parts=[(f,rows(f)) for f in ('mk25.py','mk50.py','mk91.py','mk147.py')]; cards=[c for _,p in parts for c in p]; FOLD={c[1]:'kfs'+f[2:-3] for f,p in parts for c in p}; src=open('mktok.py').read(); toks=eval(re.search(r'^C=(\[.*\])$',src,re.M)[1]); COL=eval(re.search(r'^COL=(\{.*\})$',src,re.M)[1])
 slug=lambda n:re.sub(r'[^a-z0-9]+','-',n.lower().replace("'",'')).strip('-')
 def pic(d,n,out):
     im=Image.open(f"{d}/{n.replace(chr(39),'')}.png").convert('RGB')
@@ -15,7 +15,7 @@ os.makedirs(REPO+'/cards',exist_ok=True)
 for f in glob.glob(REPO+'/cards/*.jpg'): os.remove(f)
 O=lambda s:''.join(q for q in 'WUBRG' if q in s); D={'white':'W','blue':'U','black':'B','red':'R','green':'G'}
 URL='https://raw.githubusercontent.com/Gh0stwen/king-field-set/main/cards/%s.jpg?v='+str(VER)
-def mt(t): return 'Creature' if 'Summon' in t or 'Creature' in t else 'Instant' if 'Interrupt' in t else next(q for q in('Land','Artifact','Enchantment','Instant','Sorcery') if q in t)
+def mt(t): return 'Enchantment' if t.startswith('Enchant') else 'Creature' if 'Summon' in t or 'Creature' in t else 'Instant' if 'Interrupt' in t else next(q for q in('Land','Artifact','Enchantment','Instant','Sorcery') if q in t)
 row={'Land':0,'Creature':2,'Instant':3,'Sorcery':3,'Artifact':1,'Enchantment':1}
 x=['<?xml version="1.0" encoding="UTF-8"?>','<cockatrice_carddatabase version="4">',"<sets><set><name>KFS</name><longname>King's Field</longname><settype>Custom</settype><releasedate>2015-12-25</releasedate></set></sets>",'<cards>']
 def add(n,cost,t,ra,tx,pt,num,s,col=None,extra=''):
@@ -23,8 +23,8 @@ def add(n,cost,t,ra,tx,pt,num,s,col=None,extra=''):
     p=f'<layout>normal</layout><side>front</side><type>{t}</type><maintype>{m}</maintype>'+(f'<manacost>{cost}</manacost>' if cost else '')+f'<cmc>{sum(int(a) if a.isdigit() else 1 for a in q)}</cmc>'+(f'<colors>{col}</colors>' if col else '')+(f'<coloridentity>{ident}</coloridentity>' if ident else '')+(f'<pt>{pt}</pt>' if pt else '')
     x.append(f'<card><name>{escape(n)}</name><text>{escape(tx)}</text><prop>{p}</prop><set rarity="{ra.split()[0]}" uuid="{uuid.uuid5(uuid.NAMESPACE_URL,"KFS"+n)}" num="{num}" picurl="{URL%s}">KFS</set>{extra}<tablerow>{row[m]}</tablerow></card>')
 for i,(k,n,c,t,r,tx,pt) in enumerate(cards,1):
-    d='kfs25' if i<=25 else 'kfs50'; pic(d,n,f'{REPO}/cards/{slug(n)}.jpg'); add(n,c,t,r,tx,pt,i,slug(n))
-BY={'Villager':[('David Silviera',2)],'Skeleton':[('Skull Master',0)],'Ghost Beast':[('Walwind',0)],'Black Flame Dragon':[('Thedek',2)],'Termite':[('Queen Termite',0)],'Two-Headed Dragon':[('Shudom',0)]}
+    pic(FOLD[n],n,f'{REPO}/cards/{slug(n)}.jpg'); add(n,c,t,r,tx,pt,i,slug(n))
+BY={'Villager':[('David Silviera',2)],'Skeleton':[('Skull Master',0)],'Ghost Beast':[('Walwind',0)],'Black Flame Dragon':[('Thedek',2)],'Termite':[('Queen Termite',0)],'Two-Headed Dragon':[('Shudom',0)],'One-Eyed Giant':[('Shaddam',0)],'Golem':[('Ungrund',0)]}
 for i,(k,n,_,t,r,tx,pt) in enumerate(toks,1):
     pic('kfstok',n,f'{REPO}/cards/token-{slug(n)}.jpg'); nm=n+' (KFS)' if n in('Skeleton','Two-Headed Dragon') else n
     add(nm,'',t,r,tx,pt,f'T{i}','token-'+slug(n),D[COL[n]],''.join('<reverse-related'+(f' count="{q}"' if q else '')+f'>{b}</reverse-related>' for b,q in BY[n])+'<token>1</token>')
