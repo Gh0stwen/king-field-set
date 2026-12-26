@@ -34,7 +34,7 @@ bl=lambda im,r=5:im.filter(ImageFilter.GaussianBlur(r))
 # --- white
 finish(fig(bl(crop(F('g1_movie000/0140'),.6,.5,1),4) if 0 else bl(grade(crop(F('g1_movie000/0139'),.72,.5,1),1.05),3),'Kf3-imperial-guard-render2',.45,1.0,.95,(255,214,170),b=1.15),'Imperial Guard')
 finish(crop(F('g1_movie000/0170'),.27,.5,1),'Houser Forester')
-finish(grade(crop(F('g1_movie010/0120'),.5,.5,1),1,1.1,1.6),'Orladin')
+finish(grade(crop(F('g1_movie010/0120'),.5,.5,1),1,1.1,1.6),'Orladins Judgement')
 finish(fig(grade(bl(crop(F('g1_movie000/0025'),.5,.2,.6) if 0 else crop(F('g1_movie000/0018'),.5,.5,1),3),.95,1.1,.9),'Kf3-seath-render',.5,1.03,1.0,(235,240,255),b=1.35,glow=(150,170,230),shadow=False,c=1.35),'Seath')
 # --- blue
 finish(fig(grade(bl(crop(F('g1_movie010/0057'),.42,.6,1),3),.75,1.1),'Kf2-refma-render',.5,.86,.7,(205,235,255),glow=(60,130,170),shadow=False,c=1.2),'Refma')
@@ -57,7 +57,7 @@ finish(grade(crop(fire('0042',76),.5,.5,1),1.45,1.2,1.35),'Fire Storm')
 finish(fig(grade(bl(crop(fire('0050'),.75,.62,.75),3),1.3,1.2,1.4),'Kf3-salamander-render',.45,1.02,.95,(255,205,150),b=1.35,glow=(170,60,10),shadow=False),'Salamander')
 b=grade(bl(crop(fire('0062'),.45,.65,.7),3),1.3,1.25,1.5)
 b=fig(b,'Kf2-guyra-render',.72,.62,.55,(255,140,60),b=.35,glow=(200,70,10),shadow=False,flip=True,amt=.5)
-finish(fig(b,'Kf2-guyra-render',.34,.99,.8,(255,150,70),b=.4,glow=(200,70,10),shadow=False,amt=.5),'Thedek')
+finish(fig(b,'Kf2-guyra-render',.34,.99,.8,(255,150,70),b=.4,glow=(200,70,10),shadow=False,amt=.5),'Thedeks Summoning')
 j=Image.open('iso/g2/PSP_GAME/PIC1.PNG').convert('RGB').filter(ImageFilter.MedianFilter(3)); finish(grade(crop(j,.5,.62,.76),1.05,1.1),'Jean Alfred Forester',sharp=30)
 # --- green
 g=F('g1_movie010/0084')

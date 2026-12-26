@@ -13,7 +13,7 @@ l=ImageOps.autocontrast(crop(g,.38,.0,.51).convert('L'),cutoff=1)
 c=ImageOps.colorize(l,(3,1,3),(255,205,120),mid=(105,24,6),midpoint=135)
 hot=flames(fl,620,1.5); hot2=ImageOps.mirror(flames(fl2,430,1.4))
 c=ImageChops.screen(ImageChops.screen(c,ImageOps.colorize(hot.convert('L'),(0,0,0),(255,220,130),mid=(200,60,5),midpoint=95)),ImageOps.colorize(hot2.convert('L'),(0,0,0),(255,200,110),mid=(150,35,0),midpoint=110))
-finish(c,'Thedek')
+finish(c,'Thedeks Summoning')
 # Salamander: closer, in the red vault, breathing fire
 bg=grade(bl(crop(fr('g2_movie203/0081',88,150),.62,.5,.95),5),1.05,1.1,1.1)
 im=fig(bg,'Kf3-salamander-render',.62,1.1,1.12,(255,190,120),b=1.45,glow=(150,40,5),shadow=False,c=1.2,s=1.1)

@@ -124,7 +124,7 @@ def _():
         for k in range(160): t=q.uniform(0,1)**1.3; o=q.normal(0,r0*.42*(1-t*.75)); L=r0*5.2*t; X,Y=x+L*.78+o*.62,y-L*.62+o*.78; w=r0*.3*(1-t)+3; c=(255,int(210-150*t),int(110*(1-t)**2)); c=tuple(int(v*(1-t*.75)) for v in c); d.ellipse((X-w,Y-w,X+w,Y+w),fill=c)
         d.ellipse((x-r0*1.12,y-r0*1.12,x+r0*1.12,y+r0*1.12),fill=(255,150,40)); f=f.filter(ImageFilter.GaussianBlur(r0*.13)); b=SC(SC(b,f.filter(ImageFilter.GaussianBlur(30))),f); b=rock(b,x,y,r0,130+i,(1.7,.85,.5),.3)
     return SC(b,fire_l(fl2,230,1.2))
-@art('Seaths Holy Water')
+@art('Seaths Cursed Waters')
 def _():
     b=grade(crop(F('g2_movie210/0107'),.5,.36,.7),.95,1.15); im=WK('KF2-figure-of-seath') ; b=fig(b,'KF2-figure-of-seath',.5,.62,.6,(235,248,255),b=1.25,glow=(90,190,210),shadow=False); z=NEW(); d=ImageDraw.Draw(z); r=rg(17)
     for k,(x1,b1) in enumerate(((60,-240),(370,-70),(730,70),(1040,240))):

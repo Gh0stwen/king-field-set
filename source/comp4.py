@@ -23,7 +23,7 @@ if __name__=='__main__':
     # Thedek
     b=grade(bl(crop(fr('g2_movie203/0081',88,150),.55,.5,1),6),1.2,1.15,1.2); b=ImageChops.screen(b,fire_l(fl2,760,1.3)); 
     b=beast(b,'wyvern',430,640,40,(8,4,6),(190,70,20),flip=True); b=beast(b,'wyvern',760,40,110,(6,3,5),(255,120,40),rimw=12)
-    b=ImageChops.screen(b,fire_l(ImageOps.mirror(fl),420,1.5)); finish(b,'Thedek')
+    b=ImageChops.screen(b,fire_l(ImageOps.mirror(fl),420,1.5)); finish(b,'Thedeks Summoning')
     # white
     finish(grade(crop(WK('Kf3-silviera-closeup').convert('RGB'),.5,.45,.98),1.9,1.05,.95),'David Silviera')
     j=WK('Juedds_Kross_manual').convert('RGB'); b=grade(bl(crop(F('g1_movie000/0277'),.25,.5,.8),6),1.3); jj=j.crop((0,0,319,300)).resize((int(319*3.05),int(300*3.05)),Image.LANCZOS); m=jj.convert('L').point(lambda v:0 if v<14 else 255).filter(ImageFilter.MedianFilter(7)).filter(ImageFilter.GaussianBlur(2)); lay=b.copy(); lay.paste(jj,(70,0),m); finish(lay,'Juedds Kross')

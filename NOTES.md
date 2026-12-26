@@ -49,7 +49,8 @@
 - No mana sources that speed you up on turn one, and no effects that make spells free. Seath's Plume only helps Ancient spells.
 - Crystal Flask can be refilled once each turn, on any player's turn.
 - Earnest Clyde finds only Knights, Soldiers and Kings.
-- Names changed from the games because they read better: Ball of Fire (Fire Ball), Falling Water (Water Fall), Thedek's Flame (Flame), Thedek's Fire Spirit (Flame Spirit), Tree of the Dragon King.
+- Names changed from the games because they read better: Ball of Fire (Fire Ball), Falling Water (Water Fall), Thedek's Flame (Flame), Thedek's Fire Spirit (Flame Spirit), Tree of the Dragon King, Orladin's Judgement (Orladin, the spell), Thedek's Summoning (Thedek), Undead Tunneller (Undead Born). Seath's Cursed Waters is the spell Seath.
+- Lifelink: Gain 1 life for every 1 damage X deals.
 - Ice Blade stops you casting Pyromancy spells, as in the game.
 
 ## Progress
@@ -61,3 +62,4 @@ All 206 cards and 8 tokens are done. Next: a full review in Cockatrice, then the
 - Batch 4: Noel Forester, Bishop, Ichrius, Calmathar, Ungrund, Shaddam, King Harvine, Reinhardt's Black Knight, Soldier of Necron, Dragomaster, the Mecha monsters, Skeleton of the Giant, Garan Tess and the One-Eyed Giant token.
 - Batch 5: Garrison Barracks, Underworld Prison, Passage of Death, Mage's Lighthouse, Verdite Castle (a painting) and the spell effects.
 - Batch 6: Cable and Gable use other models. Wind Candlestick, Harvine's Sacred Flame and the hall in Palace of the Wind were drawn for this set.
+- Utter Darkness shows Joe Santos, who holds a candle in King's Field III. The smoke was drawn for this set. The far walkways in Guyra's Dimension were drawn too.

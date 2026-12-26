@@ -79,7 +79,7 @@ def _(): return grade(crop(WK('Kf3-throne-of-ichrius-location').convert('RGB'),.
 @art('Skull Soldier')
 def _():
     b=grade(bl(crop(F('g1_movie000/0117'),.5,.35,.75),4),.6,1.15,.5); b=fig(b,'Kf1-skeleton-render',.2,.93,.72,(170,170,190),b=.6); b=fig(b,'Kf1-skeleton-render',.8,.93,.72,(170,170,190),b=.6); return fig(b,'Kf1-skeleton-render',.5,1.03,.98,(240,235,215),b=1.05)
-@art('Undead Born')
+@art('Undead Tunneller')
 def _(): return beast(grade(crop(F('g1_movie010/0084'),.3,.45,.9),.5,1.2,.7),'raise-zombie',640,240,270,(38,44,34),(170,185,130),tex=stone,texa=.5,rimw=12)
 A['Mummy']=lambda: fig(grade(bl(crop(F('g2_movie202/0003'),.5,.5,1),3),1.7,1.05),'Kf3-mummy-render',.52,1.02,1.0,(245,230,200),b=1.0,c=1.2)
 @art('Curse')
@@ -151,7 +151,7 @@ def _(): return grade(crop(WK('Kf3-elrus-location').convert('RGB'),.72,.76,.42),
 def _():
     b=grade(tint(crop(F('g1_movie011/0005'),.45,.55,.9),(70,130,120),.4),.75,1.3); b=fig(b,'Kf3-death-fighter-render',.28,1.0,.74,(150,210,190),b=.8); b=fig(b,'Kf3-crannel-render',.72,1.0,.7,(150,210,190),b=.8,flip=True)
     n=Image.fromarray(np.random.default_rng(3).integers(0,255,(8,7),dtype='uint8')).resize((W,H),Image.BICUBIC); n2=Image.fromarray(np.random.default_rng(8).integers(0,255,(26,16),dtype='uint8')).resize((W,H),Image.BICUBIC); m=Image.blend(n,n2,.45).point(lambda v:int(min(205,max(0,(v-85)*1.7)))); return Image.composite(NEW((160,205,180)),b,m)
-@art('Undead Born')
+@art('Undead Tunneller')
 def _():
     b=grade(crop(F('g1_movie010/0084'),.3,.45,.9),.62,1.2,.8); b=SC(b,radial(560,640,420,(70,30,110),1.5)); f=fig(b,'Kf3-skeleton-render',.52,1.5,1.28,(215,205,240),b=.95,shadow=False); g=grade(crop(F('g1_movie010/0084'),.3,.45,.9),.42,1.2,.8); m=Image.new('L',(W,H)); d=ImageDraw.Draw(m); p=[(0,H)]; r=np.random.default_rng(3)
     for x in range(0,W+1,22): p.append((x,775-95*np.exp(-((x-570)/210)**2)+r.integers(-9,9)))

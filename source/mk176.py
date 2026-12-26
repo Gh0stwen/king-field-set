@@ -23,7 +23,7 @@ C=[
 ('G', 'Stone', '1G', 'Sorcery', 'common', 'Stone deals 4 damage to target creature unless its controller pays {2}.', ''),
 ('G', 'Earth Wave', '2G', 'Sorcery', 'common', 'Creatures without flying cannot block this turn.', ''),
 ('M', 'Meteor', '3RG', 'Pyromancy Sorcery', 'rare', 'Meteor deals 6 damage to target creature and 2 damage to each other creature without flying.', ''),
-('M', "Seath's Holy Water", '3WU', 'Ancient Sorcery', 'rare', "Seath's Holy Water deals 2 damage to each creature target opponent controls. Gain 4 life.", ''),
+('M', "Seath's Cursed Waters", '3WU', 'Ancient Sorcery', 'rare', "Seath's Cursed Waters deals 2 damage to each creature target opponent controls. Gain 4 life.", ''),
 ('L', 'Quist', '', 'Land', 'common', 'Quist comes into play tapped.\nWhen Quist comes into play, gain 1 life.\n{T}: Add {W} or {U} to your mana pool.', ''),
 ('L', 'Underworld Prison', '', 'Land', 'common', 'Underworld Prison comes into play tapped.\nWhen Underworld Prison comes into play, gain 1 life.\n{T}: Add {U} or {B} to your mana pool.', ''),
 ('L', 'Passage of Death', '', 'Land', 'common', 'Passage of Death comes into play tapped.\nWhen Passage of Death comes into play, gain 1 life.\n{T}: Add {B} or {R} to your mana pool.', ''),
