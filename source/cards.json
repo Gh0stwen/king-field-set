@@ -2,7 +2,7 @@
  {
   "name": "Imperial Guard",
   "cost": "2W",
-  "type": "Summon Soldier",
+  "type": "Summon Human Soldier",
   "rarity": "common",
   "text": "Attacking does not cause Imperial Guard to tap.",
   "pt": "3/2"
@@ -10,7 +10,7 @@
  {
   "name": "Houser Forester",
   "cost": "1WW",
-  "type": "Summon Soldier Legend",
+  "type": "Summon Human Soldier Legend",
   "rarity": "rare",
   "text": "First strike\nAll other Soldiers you control get +1/+1.",
   "pt": "2/2"
@@ -58,7 +58,7 @@
  {
   "name": "Alexander",
   "cost": "2UU",
-  "type": "Summon Champion Legend",
+  "type": "Summon Human Champion Legend",
   "rarity": "mythic rare",
   "text": "When Alexander comes into play, search your library or graveyard for an Ancient artifact card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.\n{3}{U}, Sacrifice Alexander: Exile target nonland permanent.",
   "pt": "3/3"
@@ -122,7 +122,7 @@
  {
   "name": "Jean Alfred Forester",
   "cost": "1RR",
-  "type": "Summon Champion Legend",
+  "type": "Summon Human Champion Legend",
   "rarity": "mythic rare",
   "text": "First strike\nJean can attack the turn he comes into play.",
   "pt": "4/3"
@@ -156,13 +156,13 @@
   "cost": "4GG",
   "type": "Summon Ancient Dragon Legend",
   "rarity": "mythic rare",
-  "text": "Draw one extra card during your draw phase.\nWhen Vallad is put into the graveyard from play, search your library for Seath or Guyra and put it into play. Reshuffle your library afterwards.",
+  "text": "Draw one extra card during your draw phase.\nWhen Vallad is put into the graveyard from play, search your library for Seath or Guyra. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
   "pt": "0/8"
  },
  {
   "name": "Lyle Forester",
   "cost": "1WUR",
-  "type": "Summon Champion Legend",
+  "type": "Summon Human Champion Legend",
   "rarity": "mythic rare",
   "text": "First strike\nYour Ancient spells cost {1} less to play.\nLyle gets +1/+1 for each Ancient card you control.",
   "pt": "3/3"
@@ -202,15 +202,15 @@
  {
   "name": "David Silviera",
   "cost": "3W",
-  "type": "Summon Soldier Legend",
+  "type": "Summon Human Soldier Legend",
   "rarity": "uncommon",
-  "text": "When David Silviera comes into play, put two Villager tokens into play. Treat these tokens as 1/1 white creatures that count as Soldiers.",
+  "text": "When David Silviera comes into play, put two Villager tokens into play. Treat these tokens as 1/1 white creatures that count as Human Soldiers.",
   "pt": "2/3"
  },
  {
   "name": "Juedds Kross",
   "cost": "1W",
-  "type": "Summon Cleric Legend",
+  "type": "Summon Human Cleric Legend",
   "rarity": "uncommon",
   "text": "{W}, {T}: Exile target card in any graveyard. Gain 1 life.",
   "pt": "1/2"
@@ -266,7 +266,7 @@
  {
   "name": "Reinhardt III",
   "cost": "2BB",
-  "type": "Summon King Legend",
+  "type": "Summon Human King Legend",
   "rarity": "mythic rare",
   "text": "Trample\nDuring your upkeep, sacrifice another creature or Reinhardt III deals 3 damage to you.\n{2}{B}: Regenerate",
   "pt": "5/5"
@@ -298,7 +298,7 @@
  {
   "name": "Evil Dark Magician",
   "cost": "3B",
-  "type": "Summon Wizard",
+  "type": "Summon Human Wizard",
   "rarity": "rare",
   "text": "{3}{B}, {T}: Take target creature from any graveyard and put it into play under your control. If you lose control of Evil Dark Magician or he leaves play, bury that creature.",
   "pt": "1/3"
@@ -306,7 +306,7 @@
  {
   "name": "Garnabus",
   "cost": "2RR",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "rare",
   "text": "All Elementals you control get +1/+1.\n{1}{R}, {T}: Garnabus deals 2 damage to target creature.",
   "pt": "2/3"
@@ -362,7 +362,7 @@
  {
   "name": "Necron",
   "cost": "2BR",
-  "type": "Summon Champion Legend",
+  "type": "Summon Human Champion Legend",
   "rarity": "mythic rare",
   "text": "{1}{R}, {T}: Necron deals an amount of damage equal to his power to target creature. That creature deals an amount of damage equal to its power to Necron.",
   "pt": "4/4"
@@ -370,7 +370,7 @@
  {
   "name": "King Alfred",
   "cost": "3WB",
-  "type": "Summon King Legend",
+  "type": "Summon Human King Legend",
   "rarity": "rare",
   "text": "First strike\nWhen King Alfred is put into the graveyard from play, search your library for Moonlight Sword and put it into your hand. Reshuffle your library afterwards.",
   "pt": "5/4"
@@ -402,7 +402,7 @@
  {
   "name": "Watts Virgil",
   "cost": "1W",
-  "type": "Summon Soldier Legend",
+  "type": "Summon Human Soldier Legend",
   "rarity": "uncommon",
   "text": "{T}: Prevent up to 2 damage to any Soldier.",
   "pt": "2/2"
@@ -410,7 +410,7 @@
  {
   "name": "Basque Crize",
   "cost": "W",
-  "type": "Summon Soldier Legend",
+  "type": "Summon Human Soldier Legend",
   "rarity": "uncommon",
   "text": "{2}{W}, Sacrifice Basque Crize: Search your library for a Soldier card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
   "pt": "1/1"
@@ -418,7 +418,7 @@
  {
   "name": "Verdite Armored Infantry",
   "cost": "3W",
-  "type": "Summon Soldier",
+  "type": "Summon Human Soldier",
   "rarity": "common",
   "text": "As long as you control any other Soldiers, Verdite Armored Infantry gets +2/+0.",
   "pt": "2/4"
@@ -577,10 +577,10 @@
  },
  {
   "name": "Poison the King",
-  "cost": "BB",
+  "cost": "2B",
   "type": "Instant",
   "rarity": "uncommon",
-  "text": "Bury target legend.",
+  "text": "Bury target legend. That legend's controller loses 2 life.",
   "pt": ""
  },
  {
@@ -738,7 +738,7 @@
  {
   "name": "Noel Forester",
   "cost": "2W",
-  "type": "Summon Queen Legend",
+  "type": "Summon Human Queen Legend",
   "rarity": "rare",
   "text": "{T}: Target attacking creature deals no combat damage this turn.\nDuring your upkeep, gain 2 life if you control any Kings.",
   "pt": "1/3"
@@ -746,7 +746,7 @@
  {
   "name": "Zul Arifin",
   "cost": "2W",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "rare",
   "text": "{1}{W}, {T}: Target creature becomes unblockable until end of turn.\n{1}{W}, {T}: Regenerate target creature.",
   "pt": "1/3"
@@ -754,7 +754,7 @@
  {
   "name": "Bishop",
   "cost": "2W",
-  "type": "Summon Cleric",
+  "type": "Summon Human Cleric",
   "rarity": "uncommon",
   "text": "You may choose not to untap Bishop during your untap phase.\n{1}{W}, {T}: Target creature cannot attack or block as long as Bishop remains tapped.",
   "pt": "1/3"
@@ -762,15 +762,15 @@
  {
   "name": "Earnest Clyde",
   "cost": "3W",
-  "type": "Summon Noble Legend",
+  "type": "Summon Human Noble Legend",
   "rarity": "uncommon",
-  "text": "When Earnest Clyde comes into play, look at the top five cards of your library. Put all Knight, Soldier, and King cards from among them into your hand and the rest on the bottom of your library.",
+  "text": "When Earnest Clyde comes into play, look at the top five cards of your library. Put up to two Knight, Soldier, or King cards from among them into your hand and the rest on the bottom of your library.",
   "pt": "2/3"
  },
  {
   "name": "Nola Bagil",
   "cost": "1W",
-  "type": "Summon Townsfolk Legend",
+  "type": "Summon Human Townsfolk Legend",
   "rarity": "rare",
   "text": "{1}, Sacrifice Nola Bagil: Target creature permanently loses all abilities and becomes white.",
   "pt": "1/2"
@@ -778,7 +778,7 @@
  {
   "name": "Yvette Bince",
   "cost": "1W",
-  "type": "Summon Townsfolk Legend",
+  "type": "Summon Human Townsfolk Legend",
   "rarity": "uncommon",
   "text": "When Yvette Bince comes into play, search your library for Sal Estrada or a plains card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
   "pt": "1/1"
@@ -786,7 +786,7 @@
  {
   "name": "Sal Estrada",
   "cost": "1W",
-  "type": "Summon Knight Legend",
+  "type": "Summon Human Knight Legend",
   "rarity": "uncommon",
   "text": "Sal Estrada cannot attack or block unless you control Yvette Bince.\n{2}: Ignore this effect until end of turn.",
   "pt": "3/4"
@@ -826,7 +826,7 @@
  {
   "name": "Calmathar",
   "cost": "2U",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "rare",
   "text": "{2}{U}, {T}: All creatures you control gain flying until end of turn.\n{U}: Return Calmathar to owner's hand.",
   "pt": "2/2"
@@ -834,7 +834,7 @@
  {
   "name": "Meryl",
   "cost": "1U",
-  "type": "Summon Fortune-Teller Legend",
+  "type": "Summon Human Fortune-Teller Legend",
   "rarity": "uncommon",
   "text": "Play with the top card of your library face up.\n{U}, {T}: Put the top card of your library on the bottom of your library.",
   "pt": "1/2"
@@ -874,7 +874,7 @@
  {
   "name": "Reinhardt II",
   "cost": "3B",
-  "type": "Summon King Legend",
+  "type": "Summon Human King Legend",
   "rarity": "rare",
   "text": "When Reinhardt II comes into play, you may bury target other legend. If you do, lose 3 life.",
   "pt": "3/3"
@@ -882,7 +882,7 @@
  {
   "name": "Reinhardt's Black Knight",
   "cost": "2BB",
-  "type": "Summon Knight Legend",
+  "type": "Summon Human Knight Legend",
   "rarity": "rare",
   "text": "First strike\nWhen Reinhardt's Black Knight is put into the graveyard from play, destroy target nonblack creature.",
   "pt": "3/2"
@@ -914,7 +914,7 @@
  {
   "name": "Gill Baccas",
   "cost": "2B",
-  "type": "Summon Thief Legend",
+  "type": "Summon Human Thief Legend",
   "rarity": "uncommon",
   "text": "If Gill Baccas attacks and is not blocked, gain control of target artifact defending player controls.\n{1}, Sacrifice an artifact: Gain 3 life.",
   "pt": "1/2"
@@ -922,7 +922,7 @@
  {
   "name": "Soldier of Necron",
   "cost": "1B",
-  "type": "Summon Soldier",
+  "type": "Summon Human Soldier",
   "rarity": "common",
   "text": "{B}: All damage dealt to target legend you control this turn is dealt to Soldier of Necron instead.",
   "pt": "2/1"
@@ -954,7 +954,7 @@
  {
   "name": "Shaddam",
   "cost": "3RR",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "rare",
   "text": "When Shaddam comes into play, put a One-Eyed Giant token into play. Treat this token as a 4/4 red creature.",
   "pt": "2/2"
@@ -986,7 +986,7 @@
  {
   "name": "Heinz Ruhart",
   "cost": "1R",
-  "type": "Summon Minstrel Legend",
+  "type": "Summon Human Minstrel Legend",
   "rarity": "uncommon",
   "text": "Heinz Ruhart cannot attack or block.\n{1}{R}, {T}: All attacking creatures get +1/+0 until end of turn.",
   "pt": "1/1"
@@ -1034,7 +1034,7 @@
  {
   "name": "Ungrund",
   "cost": "3G",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "rare",
   "text": "{2}{G}, {T}: Put a Golem token into play. Treat this token as a 3/3 green creature.\nWhen you control three or more Golems, bury Ungrund.",
   "pt": "1/3"
@@ -1114,7 +1114,7 @@
  {
   "name": "Orladin the Great Archmage",
   "cost": "WUBRG",
-  "type": "Summon Ancient Wizard Legend",
+  "type": "Summon Ancient Human Wizard Legend",
   "rarity": "mythic rare",
   "text": "Orladin cannot be destroyed.\nDuring your upkeep, search your library for an Ancient card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
   "pt": "5/5"
@@ -1122,7 +1122,7 @@
  {
   "name": "King Harvine",
   "cost": "3UR",
-  "type": "Summon King Wizard Legend",
+  "type": "Summon Human King Wizard Legend",
   "rarity": "mythic rare",
   "text": "Flying\nWhen King Harvine comes into play, return all other creatures without flying to owners' hands.",
   "pt": "4/4"
@@ -1130,7 +1130,7 @@
  {
   "name": "Rally Kelvim",
   "cost": "1WU",
-  "type": "Summon Wizard Legend",
+  "type": "Summon Human Wizard Legend",
   "rarity": "uncommon",
   "text": "Skip your discard phase.\n{1}{W}, {T}: Gain 1 life for each card in your hand.",
   "pt": "1/3"
@@ -1458,7 +1458,7 @@
  {
   "name": "Priscilla Gomez",
   "cost": "GW",
-  "type": "Summon Townsfolk Legend",
+  "type": "Summon Human Townsfolk Legend",
   "rarity": "uncommon",
   "text": "Priscilla Gomez cannot attack.\n{T}: Target creature gets +1/+1 until end of turn. If that creature is a Plant, it gets +3/+3 instead.",
   "pt": "1/3"
@@ -1602,7 +1602,7 @@
  {
   "name": "Wilfred Light",
   "cost": "1GW",
-  "type": "Summon Merchant Legend",
+  "type": "Summon Human Merchant Legend",
   "rarity": "rare",
   "text": "When Wilfred Light comes into play, exile the top four cards of your library face up.\n{2}: Put one of the cards exiled by Wilfred Light into your hand. Use this ability only once each turn.",
   "pt": "1/3"
@@ -1646,5 +1646,13 @@
   "rarity": "common",
   "text": "{1}, {T}, Sacrifice Earth Herb: Prevent up to 3 damage to any creature or player.",
   "pt": ""
+ },
+ {
+  "name": "Seed of Evil",
+  "cost": "6",
+  "type": "Summon Ancient Evil Legend",
+  "rarity": "mythic rare",
+  "text": "At the beginning of each turn, a basic land you control other than Wastes permanently becomes Wastes. (It adds only colorless mana.)\nWhenever a Dragon you control is put into the graveyard from play, you may return Seed of Evil from your graveyard to play.\n{6}, {T}: Bury target creature an opponent controls. Put a +1/+1 counter on Seed of Evil.",
+  "pt": "4/4"
  }
 ]

@@ -8,12 +8,13 @@ def art(k):
     d.text((500,375),'art to come',font=f,fill=tuple(min(255,c+50) for c in a),anchor='mm'); return im
 L='Reshuffle your library afterwards.'
 C=[
-('M', 'Wilfred Light', '1GW', 'Summon Merchant Legend', 'rare', 'When Wilfred Light comes into play, exile the top four cards of your library face up.\n{2}: Put one of the cards exiled by Wilfred Light into your hand. Use this ability only once each turn.', '1/3'),
+('M', 'Wilfred Light', '1GW', 'Summon Human Merchant Legend', 'rare', 'When Wilfred Light comes into play, exile the top four cards of your library face up.\n{2}: Put one of the cards exiled by Wilfred Light into your hand. Use this ability only once each turn.', '1/3'),
 ('A', "Seath's Sword", '4', 'Ancient Artifact', 'rare', '{2}, {T}: All damage dealt to target creature by creatures this turn is reduced to 0.', ''),
 ('A', 'Dragon Sword', '3', 'Artifact', 'rare', '{1}, {T}: Target creature gets +1/+1 until end of turn.\n{4}, Sacrifice Dragon Sword: Search your library for Moonlight Sword and put it into your hand. Reshuffle your library afterwards.', ''),
 ('A', 'Crystal Flask', '2', 'Artifact', 'uncommon', 'Crystal Flask does not untap during your untap phase.\n{T}: Gain 3 life.\n{3}: Untap Crystal Flask. Use this ability only once each turn.', ''),
 ('A', 'Moon Gate', '2', 'Artifact', 'uncommon', "{2}, {T}: Return target creature you control to owner's hand.", ''),
 ('A', 'Earth Herb', '1', 'Artifact', 'common', '{1}, {T}, Sacrifice Earth Herb: Prevent up to 3 damage to any creature or player.', ''),
+('A', 'Seed of Evil', '6', 'Summon Ancient Evil Legend', 'mythic rare', 'At the beginning of each turn, a basic land you control other than Wastes permanently becomes Wastes. (It adds only colorless mana.)\nWhenever a Dragon you control is put into the graveyard from play, you may return Seed of Evil from your graveyard to play.\n{6}, {T}: Bury target creature an opponent controls. Put a +1/+1 counter on Seed of Evil.', '4/4'),
 ]
 FL={}
 def sy(t): return re.sub(r'((?:\{\w\})+)',lambda m:'<sym>'+m[1].replace('{','').replace('}','')+'</sym>',t)

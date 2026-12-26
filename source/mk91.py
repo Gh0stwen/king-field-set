@@ -8,9 +8,9 @@ def art(k):
     d.text((500,375),'art to come',font=f,fill=tuple(min(255,c+50) for c in a),anchor='mm'); return im
 L='Reshuffle your library afterwards.'
 C=[
-('W', 'Watts Virgil', '1W', 'Summon Soldier Legend', 'uncommon', '{T}: Prevent up to 2 damage to any Soldier.', '2/2'),
-('W', 'Basque Crize', 'W', 'Summon Soldier Legend', 'uncommon', '{2}{W}, Sacrifice Basque Crize: Search your library for a Soldier card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.', '1/1'),
-('W', 'Verdite Armored Infantry', '3W', 'Summon Soldier', 'common', 'As long as you control any other Soldiers, Verdite Armored Infantry gets +2/+0.', '2/4'),
+('W', 'Watts Virgil', '1W', 'Summon Human Soldier Legend', 'uncommon', '{T}: Prevent up to 2 damage to any Soldier.', '2/2'),
+('W', 'Basque Crize', 'W', 'Summon Human Soldier Legend', 'uncommon', '{2}{W}, Sacrifice Basque Crize: Search your library for a Soldier card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.', '1/1'),
+('W', 'Verdite Armored Infantry', '3W', 'Summon Human Soldier', 'common', 'As long as you control any other Soldiers, Verdite Armored Infantry gets +2/+0.', '2/4'),
 ('W', 'Lightning Volt', '1W', 'Instant', 'common', 'Lightning Volt deals 3 damage to target tapped creature.', ''),
 ('W', 'Tower of Prayer', '1W', 'Enchantment', 'uncommon', 'Each turn, each black creature cannot attack you unless its controller pays an additional {2} for that creature.', ''),
 ('W', 'Day of the Seal', '2W', 'Instant', 'uncommon', 'Exile target artifact, enchantment, or Ancient creature.', ''),
@@ -30,7 +30,7 @@ C=[
 ('B', 'Undead Tunneller', 'B', 'Summon Skeleton', 'common', '{B}, Sacrifice Undead Tunneller: Target creature cannot block this turn.', '1/1'),
 ('B', 'Mummy', '2B', 'Summon Ancient Mummy', 'common', 'Mummy cannot attack unless a creature attacked you during the last turn.', '3/3'),
 ('B', 'Curse', '1B', 'Enchant Creature', 'common', 'Enchanted creature gets -2/-1.', ''),
-('B', 'Poison the King', 'BB', 'Instant', 'uncommon', 'Bury target legend.', ''),
+('B', 'Poison the King', '2B', 'Instant', 'uncommon', "Bury target legend. That legend's controller loses 2 life.", ''),
 ('R', 'Ball of Fire', '1R', 'Pyromancy Sorcery', 'common', 'Ball of Fire deals 3 damage to target creature. If you control any Ancient cards, Ball of Fire deals 5 damage instead.', ''),
 ('R', 'Billent', '2R', 'Summon Elemental', 'common', 'Billent cannot attack.\n{R}: Billent deals 1 damage to target attacking creature. Use this ability only once each turn.', '1/4'),
 ('R', 'Gable', 'R', 'Summon Elemental', 'common', 'If Gable is the target of a spell or effect, bury Gable.', '2/2'),
