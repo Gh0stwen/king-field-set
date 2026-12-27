@@ -69,3 +69,5 @@ All 207 cards and 8 tokens are done. The Draftmancer file is done too.
 - Batch 6: Cable and Gable use other models. Wind Candlestick, Harvine's Sacred Flame and the hall in Palace of the Wind were drawn for this set.
 - Utter Darkness shows Joe Santos, who holds a candle in King's Field III. The smoke was drawn for this set. The far walkways in Guyra's Dimension were drawn too.
 - Seed of Evil has no picture in any game. It was drawn for this set with rock and bark textures from the games.
+
+- After running `source/export.py`, run `python3 source/fixtypes.py cockatrice/04.KingsField.xml`, so Cockatrice can search by type.
