@@ -260,7 +260,7 @@
   "cost": "4UU",
   "type": "Ancient Sorcery",
   "rarity": "rare",
-  "text": "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying.",
+  "text": "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying that counts as a Spirit Beast.",
   "pt": ""
  },
  {
@@ -562,7 +562,7 @@
  {
   "name": "Mummy",
   "cost": "2B",
-  "type": "Summon Ancient Mummy",
+  "type": "Summon Ancient Zombie",
   "rarity": "common",
   "text": "Mummy cannot attack unless a creature attacked you during the last turn.",
   "pt": "3/3"
@@ -634,7 +634,7 @@
  {
   "name": "Stool",
   "cost": "G",
-  "type": "Summon Plant",
+  "type": "Summon Plant Fungus",
   "rarity": "common",
   "text": "Stool cannot attack.\nAt the end of combat, destroy all creatures blocked by Stool.",
   "pt": "1/1"
@@ -802,7 +802,7 @@
  {
   "name": "Living Statue",
   "cost": "2W",
-  "type": "Summon Statue",
+  "type": "Summon Golem",
   "rarity": "common",
   "text": "{1}{W}: Living Statue gets +3/+0 until end of turn. Use this ability only once each turn.",
   "pt": "0/4"
@@ -810,7 +810,7 @@
  {
   "name": "Lua Stone",
   "cost": "1W",
-  "type": "Summon Statue",
+  "type": "Summon Golem",
   "rarity": "common",
   "text": "Lua Stone gets +1/+1 as long as you control any Ancient cards.",
   "pt": "1/3"
@@ -914,7 +914,7 @@
  {
   "name": "Gill Baccas",
   "cost": "2B",
-  "type": "Summon Human Thief Legend",
+  "type": "Summon Human Rogue Legend",
   "rarity": "uncommon",
   "text": "If Gill Baccas attacks and is not blocked, gain control of target artifact defending player controls.\n{1}, Sacrifice an artifact: Gain 3 life.",
   "pt": "1/2"
@@ -946,7 +946,7 @@
  {
   "name": "Phantom",
   "cost": "2B",
-  "type": "Summon Ghost",
+  "type": "Summon Spirit",
   "rarity": "common",
   "text": "Swampwalk (If defending player controls any swamps, this creature is unblockable.)\n{B}{B}: Tap target land. Use this ability only once each turn.",
   "pt": "2/2"

@@ -15,7 +15,7 @@ C=[
 ('U', 'Merrill Ur', '3UU', 'Summon Elf Legend', 'mythic rare', 'All other Elves you control get +1/+1.\n{2}{B}{B}: Return Merrill Ur to play. Use this ability only if he is in your graveyard. If he leaves play afterwards, exile him.', '3/4'),
 ('U', 'Kraken', '4UU', 'Summon Kraken', 'rare', 'Kraken cannot attack if defending player controls no islands.\n{2}{U}: Tap target creature without flying.', '6/6'),
 ('U', 'Tarn', '3U', 'Summon Ice Golem', 'common', "Any creature damaged by Tarn does not untap during its controller's next untap phase.", '2/4'),
-('U', 'Walwind', '4UU', 'Ancient Sorcery', 'rare', "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying.", ''),
+('U', 'Walwind', '4UU', 'Ancient Sorcery', 'rare', "Return up to three target creatures to owners' hands. Put a Ghost Beast token into play. Treat this token as a 3/3 blue creature with flying that counts as a Spirit Beast.", ''),
 ('B', 'Reinhardt III', '2BB', 'Summon Human King Legend', 'mythic rare', 'Trample\nDuring your upkeep, sacrifice another creature or Reinhardt III deals 3 damage to you.\n{2}{B}: Regenerate', '5/5'),
 ('B', 'Galth Fee', '3B', 'Summon Ancient Demon Legend', 'uncommon', 'Whenever Galth Fee is blocked by any creature, he deals 2 damage to that creature.\nDuring your upkeep, Galth Fee deals 1 damage to you.', '3/3'),
 ('B', 'Scythe Skeleton', '3B', 'Summon Skeleton', 'uncommon', '{B}, {T}: Target creature gets -2/-0 until end of turn.', '3/2'),
